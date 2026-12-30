@@ -22,61 +22,61 @@ Todos los servidores son del fabricante de la herramienta. Los datos y los preci
 
 Elige una herramienta para ver qué puede leer y cambiar la IA, el plan que necesitas y las fuentes.
 
-| Herramienta | Dirección del servidor MCP | Acceso | Plan gratis | Primer plan de pago |
+| Herramienta | Acceso | Plan gratis | Primer plan de pago | Dirección del servidor MCP |
 |---|---|---|---|---|
-| [Ahrefs](TOOLS.es.md#ahrefs) | `https://api.ahrefs.com/mcp/mcp` | Lee y escribe | No | 119 € al mes |
-| [Apify](TOOLS.es.md#apify) | `https://mcp.apify.com` | Lee y escribe | Sí | 19 $ al mes |
-| [Apollo](TOOLS.es.md#apollo) | `https://mcp.apollo.io/mcp` | Lee y escribe | Sí | 49 $ por usuario al mes, con pago anual |
-| [Attio](TOOLS.es.md#attio) | `https://mcp.attio.com/mcp` | Lee y escribe | Sí | 45 € al mes |
-| [Brevo](TOOLS.es.md#brevo) | `https://mcp.brevo.com/v1/brevo/mcp` | Lee y escribe | Sí | 9 $ al mes |
-| [Canva](TOOLS.es.md#canva) | `https://mcp.canva.com/mcp` | Lee y escribe | Sí | 12 € al mes |
-| [Clay](TOOLS.es.md#clay) | `https://api.clay.com/v3/mcp` | Lee y escribe | Sí | 50 $ al mes |
-| [Close](TOOLS.es.md#close) | `https://mcp.close.com/mcp` | Lee y escribe | No | 19 $ al mes |
-| [Crunchbase](TOOLS.es.md#crunchbase) | `https://mcp.crunchbase.com/` | Lee y escribe | Sí | 99 $ por usuario al mes |
-| [Crustdata](TOOLS.es.md#crustdata) | `https://mcp.crustdata.com/mcp` | Lee y escribe | Sí | Pago por uso |
-| [DataForSEO](TOOLS.es.md#dataforseo) | `https://mcp.dataforseo.com/v3/mcp` | Solo lee | No | 50 $ en un pago |
-| [DesignerBox](TOOLS.es.md#designerbox) \* | `https://mcp.designerbox.ai/api` | Lee y escribe | Sí | 15 € al mes |
-| [ElevenLabs](TOOLS.es.md#elevenlabs) | `https://api.elevenlabs.io/v1/mcp` | Lee y escribe | No | 6 $ al mes |
-| [Exa](TOOLS.es.md#exa) | `https://mcp.exa.ai/mcp` | Solo lee | Sí | 4 $ por 1.000 búsquedas Lite |
-| [Firecrawl](TOOLS.es.md#firecrawl) | `https://mcp.firecrawl.dev/v2/mcp-oauth` | Solo lee | Sí | 19 $ al mes |
-| [FullEnrich](TOOLS.es.md#fullenrich) | `https://mcp.fullenrich.com/mcp` | Solo lee | No | 29 € al mes |
-| [Google Ads](TOOLS.es.md#google-ads) | Lo instalas tú | Lee y escribe | No | Solo pagas los anuncios |
-| [Google Analytics](TOOLS.es.md#google-analytics) | Lo instalas tú | Lee y escribe | Sí | Gratis |
-| [Holded](TOOLS.es.md#holded) | `https://mcp.holded.com/mcp` | Lee y escribe | No | 19 € al mes |
-| [HubSpot](TOOLS.es.md#hubspot) | `https://mcp.hubspot.com/anthropic` | Lee y escribe | Sí | 20 $ por usuario al mes |
-| [Hunter](TOOLS.es.md#hunter) | `https://mcp.hunter.io/mcp` | Lee y escribe | Sí | 49 € al mes |
-| [Instantly](TOOLS.es.md#instantly) | `https://mcp.instantly.ai` | Lee y escribe | No | 47 $ al mes |
-| [Intercom](TOOLS.es.md#intercom) | `https://mcp.intercom.com/mcp` | Lee y escribe | No | 39 $ por usuario al mes |
-| [Klaviyo](TOOLS.es.md#klaviyo) | `https://mcp.klaviyo.com/mcp` | Lee y escribe | No | 20 $ al mes |
-| [lemlist](TOOLS.es.md#lemlist) | `https://app.lemlist.com/mcp` | Lee y escribe | No | 69 $ al mes |
-| [Lusha](TOOLS.es.md#lusha) | `https://mcp.lusha.com` | Lee y escribe | Sí | 49,90 $ al mes |
-| [Mailchimp](TOOLS.es.md#mailchimp) | `https://mcp.mailchimp.com/mcp` | Lee y escribe | Sí | 12,18 € al mes |
-| [Make](TOOLS.es.md#make) | `https://mcp.make.com` | Lee y escribe | Sí | 12 $ al mes |
-| [Meta Ads](TOOLS.es.md#meta-ads) (beta) | `https://mcp.facebook.com/ads` | Lee y escribe | No | Solo pagas los anuncios |
-| [More.You](TOOLS.es.md#moreyou) \* | `https://mcp.more.you/api` | Lee y escribe | Sí | 7 $ al mes |
-| [n8n](TOOLS.es.md#n8n) | La de tu cuenta de n8n | Lee y escribe | Sí | 24 € al mes |
-| [Peec AI](TOOLS.es.md#peec-ai) | `https://api.peec.ai/mcp` | Lee y escribe | No | 95 $ al mes |
-| [Pipedrive](TOOLS.es.md#pipedrive) | `https://mcp.pipedrive.ai/mcp` | Lee y escribe | No | 14 $ por usuario al mes, con pago anual |
-| [PostNext](TOOLS.es.md#postnext) \* | `https://mcp.postnext.io/api` | Lee y escribe | Sí | 19 € al mes |
-| [PrestaShop](TOOLS.es.md#prestashop) | Lo instalas tú | Lee y escribe | No | Descarga gratis |
-| [Reply.io](TOOLS.es.md#replyio) | `https://mcp.reply.io/` | Lee y escribe | No | 59 $ por usuario al mes |
-| [Salesforce](TOOLS.es.md#salesforce) | `https://api.salesforce.com/platform/mcp/v1/platform/headless` | Lee y escribe | No | 195 € por usuario al mes, con pago anual |
-| [SE Ranking](TOOLS.es.md#se-ranking) | `https://api.seranking.com/mcp` | Lee y escribe | No | 45 € en un pago |
-| [Semrush](TOOLS.es.md#semrush) | `https://mcp.semrush.com/v2/mcp` | Solo lee | No | 190 € al mes |
-| [Shopify](TOOLS.es.md#shopify) | `https://mcp.shopify.com` | Lee y escribe | No | 32 € al mes |
-| [Similarweb](TOOLS.es.md#similarweb) | `https://mcp.similarweb.com` | Solo lee | No | Precio a consultar |
-| [Smartlead](TOOLS.es.md#smartlead) | `https://mcp.smartlead.ai/mcp` | Lee y escribe | No | 39 $ al mes |
-| [Stripe](TOOLS.es.md#stripe) | `https://mcp.stripe.com` | Lee y escribe | No | 1,5 % + 0,25 € por pago con tarjeta europea |
-| [Supermetrics](TOOLS.es.md#supermetrics) | `https://mcp.supermetrics.com/mcp` | Lee y escribe | No | 52 € al mes |
-| [Tavily](TOOLS.es.md#tavily) | `https://mcp.tavily.com/mcp/` | Solo lee | Sí | 30 $ al mes |
-| [TikTok Ads](TOOLS.es.md#tiktok-ads) | `https://business-api.tiktok.com/open_mcp/tt-ads-mcp-layer` | Lee y escribe | No | Solo pagas los anuncios |
-| [Webflow](TOOLS.es.md#webflow) | `https://mcp.webflow.com/mcp` | Lee y escribe | Sí | 25 $ al mes |
-| [Windsor.ai](TOOLS.es.md#windsorai) | `https://mcp.windsor.ai/` | Lee y escribe | Sí | 23 $ al mes |
-| [WooCommerce](TOOLS.es.md#woocommerce) (beta) | `https://public-api.wordpress.com/wpcom/v2/mcp/v1` | Lee y escribe | Sí | Plugin gratis |
-| [WordPress.com](TOOLS.es.md#wordpresscom) | `https://public-api.wordpress.com/wpcom/v2/mcp/v1` | Lee y escribe | Sí | 9 $ al mes |
-| [Zapier](TOOLS.es.md#zapier) | `https://mcp.zapier.com/api/v1/connect` | Lee y escribe | Sí | 29,99 $ al mes |
-| [Zoho CRM](TOOLS.es.md#zoho-crm) | `https://crm.zohomcp.com/mcp/message` | Lee y escribe | Sí | 20 $ por usuario al mes |
-| [ZoomInfo](TOOLS.es.md#zoominfo) | `https://mcp.zoominfo.com/mcp` | Lee y escribe | Sí | 20 $ en un pago |
+| [Ahrefs](TOOLS.es.md#ahrefs) | Lee y escribe | No | 119 € al mes | `https://api.ahrefs.com/mcp/mcp` |
+| [Apify](TOOLS.es.md#apify) | Lee y escribe | Sí | 19 $ al mes | `https://mcp.apify.com` |
+| [Apollo](TOOLS.es.md#apollo) | Lee y escribe | Sí | 49 $ por usuario al mes, con pago anual | `https://mcp.apollo.io/mcp` |
+| [Attio](TOOLS.es.md#attio) | Lee y escribe | Sí | 45 € al mes | `https://mcp.attio.com/mcp` |
+| [Brevo](TOOLS.es.md#brevo) | Lee y escribe | Sí | 9 $ al mes | `https://mcp.brevo.com/v1/brevo/mcp` |
+| [Canva](TOOLS.es.md#canva) | Lee y escribe | Sí | 12 € al mes | `https://mcp.canva.com/mcp` |
+| [Clay](TOOLS.es.md#clay) | Lee y escribe | Sí | 50 $ al mes | `https://api.clay.com/v3/mcp` |
+| [Close](TOOLS.es.md#close) | Lee y escribe | No | 19 $ al mes | `https://mcp.close.com/mcp` |
+| [Crunchbase](TOOLS.es.md#crunchbase) | Lee y escribe | Sí | 99 $ por usuario al mes | `https://mcp.crunchbase.com/` |
+| [Crustdata](TOOLS.es.md#crustdata) | Lee y escribe | Sí | Pago por uso | `https://mcp.crustdata.com/mcp` |
+| [DataForSEO](TOOLS.es.md#dataforseo) | Solo lee | No | 50 $ en un pago | `https://mcp.dataforseo.com/v3/mcp` |
+| [DesignerBox](TOOLS.es.md#designerbox) \* | Lee y escribe | Sí | 15 € al mes | `https://mcp.designerbox.ai/api` |
+| [ElevenLabs](TOOLS.es.md#elevenlabs) | Lee y escribe | No | 6 $ al mes | `https://api.elevenlabs.io/v1/mcp` |
+| [Exa](TOOLS.es.md#exa) | Solo lee | Sí | 4 $ por 1.000 búsquedas Lite | `https://mcp.exa.ai/mcp` |
+| [Firecrawl](TOOLS.es.md#firecrawl) | Solo lee | Sí | 19 $ al mes | `https://mcp.firecrawl.dev/v2/mcp-oauth` |
+| [FullEnrich](TOOLS.es.md#fullenrich) | Solo lee | No | 29 € al mes | `https://mcp.fullenrich.com/mcp` |
+| [Google Ads](TOOLS.es.md#google-ads) | Lee y escribe | No | Solo pagas los anuncios | Lo instalas tú |
+| [Google Analytics](TOOLS.es.md#google-analytics) | Lee y escribe | Sí | Gratis | Lo instalas tú |
+| [Holded](TOOLS.es.md#holded) | Lee y escribe | No | 19 € al mes | `https://mcp.holded.com/mcp` |
+| [HubSpot](TOOLS.es.md#hubspot) | Lee y escribe | Sí | 20 $ por usuario al mes | `https://mcp.hubspot.com/anthropic` |
+| [Hunter](TOOLS.es.md#hunter) | Lee y escribe | Sí | 49 € al mes | `https://mcp.hunter.io/mcp` |
+| [Instantly](TOOLS.es.md#instantly) | Lee y escribe | No | 47 $ al mes | `https://mcp.instantly.ai` |
+| [Intercom](TOOLS.es.md#intercom) | Lee y escribe | No | 39 $ por usuario al mes | `https://mcp.intercom.com/mcp` |
+| [Klaviyo](TOOLS.es.md#klaviyo) | Lee y escribe | No | 20 $ al mes | `https://mcp.klaviyo.com/mcp` |
+| [lemlist](TOOLS.es.md#lemlist) | Lee y escribe | No | 69 $ al mes | `https://app.lemlist.com/mcp` |
+| [Lusha](TOOLS.es.md#lusha) | Lee y escribe | Sí | 49,90 $ al mes | `https://mcp.lusha.com` |
+| [Mailchimp](TOOLS.es.md#mailchimp) | Lee y escribe | Sí | 12,18 € al mes | `https://mcp.mailchimp.com/mcp` |
+| [Make](TOOLS.es.md#make) | Lee y escribe | Sí | 12 $ al mes | `https://mcp.make.com` |
+| [Meta Ads](TOOLS.es.md#meta-ads) (beta) | Lee y escribe | No | Solo pagas los anuncios | `https://mcp.facebook.com/ads` |
+| [More.You](TOOLS.es.md#moreyou) \* | Lee y escribe | Sí | 7 $ al mes | `https://mcp.more.you/api` |
+| [n8n](TOOLS.es.md#n8n) | Lee y escribe | Sí | 24 € al mes | La de tu cuenta de n8n |
+| [Peec AI](TOOLS.es.md#peec-ai) | Lee y escribe | No | 95 $ al mes | `https://api.peec.ai/mcp` |
+| [Pipedrive](TOOLS.es.md#pipedrive) | Lee y escribe | No | 14 $ por usuario al mes, con pago anual | `https://mcp.pipedrive.ai/mcp` |
+| [PostNext](TOOLS.es.md#postnext) \* | Lee y escribe | Sí | 19 € al mes | `https://mcp.postnext.io/api` |
+| [PrestaShop](TOOLS.es.md#prestashop) | Lee y escribe | No | Descarga gratis | Lo instalas tú |
+| [Reply.io](TOOLS.es.md#replyio) | Lee y escribe | No | 59 $ por usuario al mes | `https://mcp.reply.io/` |
+| [Salesforce](TOOLS.es.md#salesforce) | Lee y escribe | No | 195 € por usuario al mes, con pago anual | `https://api.salesforce.com/platform/mcp/v1/platform/headless` |
+| [SE Ranking](TOOLS.es.md#se-ranking) | Lee y escribe | No | 45 € en un pago | `https://api.seranking.com/mcp` |
+| [Semrush](TOOLS.es.md#semrush) | Solo lee | No | 190 € al mes | `https://mcp.semrush.com/v2/mcp` |
+| [Shopify](TOOLS.es.md#shopify) | Lee y escribe | No | 32 € al mes | `https://mcp.shopify.com` |
+| [Similarweb](TOOLS.es.md#similarweb) | Solo lee | No | Precio a consultar | `https://mcp.similarweb.com` |
+| [Smartlead](TOOLS.es.md#smartlead) | Lee y escribe | No | 39 $ al mes | `https://mcp.smartlead.ai/mcp` |
+| [Stripe](TOOLS.es.md#stripe) | Lee y escribe | No | 1,5 % + 0,25 € por pago con tarjeta europea | `https://mcp.stripe.com` |
+| [Supermetrics](TOOLS.es.md#supermetrics) | Lee y escribe | No | 52 € al mes | `https://mcp.supermetrics.com/mcp` |
+| [Tavily](TOOLS.es.md#tavily) | Solo lee | Sí | 30 $ al mes | `https://mcp.tavily.com/mcp/` |
+| [TikTok Ads](TOOLS.es.md#tiktok-ads) | Lee y escribe | No | Solo pagas los anuncios | `https://business-api.tiktok.com/open_mcp/tt-ads-mcp-layer` |
+| [Webflow](TOOLS.es.md#webflow) | Lee y escribe | Sí | 25 $ al mes | `https://mcp.webflow.com/mcp` |
+| [Windsor.ai](TOOLS.es.md#windsorai) | Lee y escribe | Sí | 23 $ al mes | `https://mcp.windsor.ai/` |
+| [WooCommerce](TOOLS.es.md#woocommerce) (beta) | Lee y escribe | Sí | Plugin gratis | `https://public-api.wordpress.com/wpcom/v2/mcp/v1` |
+| [WordPress.com](TOOLS.es.md#wordpresscom) | Lee y escribe | Sí | 9 $ al mes | `https://public-api.wordpress.com/wpcom/v2/mcp/v1` |
+| [Zapier](TOOLS.es.md#zapier) | Lee y escribe | Sí | 29,99 $ al mes | `https://mcp.zapier.com/api/v1/connect` |
+| [Zoho CRM](TOOLS.es.md#zoho-crm) | Lee y escribe | Sí | 20 $ por usuario al mes | `https://crm.zohomcp.com/mcp/message` |
+| [ZoomInfo](TOOLS.es.md#zoominfo) | Lee y escribe | Sí | 20 $ en un pago | `https://mcp.zoominfo.com/mcp` |
 
 \* La dirige uno de los fundadores de LeverCrew. Ninguna empresa ha pagado por estar en la lista.
 
