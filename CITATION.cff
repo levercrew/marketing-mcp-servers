@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this list, please cite it as below."
+title: "Marketing MCP servers: 53 MCP connectors for sales and marketing teams"
+type: dataset
+authors:
+  - name: "LeverCrew"
+    website: "https://www.levercrew.com/"
+date-released: "2026-12-30"
+url: "https://www.levercrew.com/mcp-connectors/"
+repository-code: "https://github.com/levercrew/marketing-mcp-servers"
+keywords:
+  - MCP servers
+  - Model Context Protocol
+  - marketing
+  - sales
