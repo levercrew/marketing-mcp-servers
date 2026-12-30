@@ -193,3 +193,9 @@ Sí, si tú lo permites. Los siete CRM de la lista dejan que la IA cambie regist
 ## Quién mantiene la lista
 
 [LeverCrew](https://www.levercrew.com/es/), una agencia de marketing con IA para equipos de ventas y marketing, en Barcelona y Madrid. Conectamos las herramientas que un equipo ya usa con la IA en nuestros proyectos de [agentes de IA](https://www.levercrew.com/es/agentes-ia/). Contacto: info@levercrew.com
+
+## Licencia
+
+Puedes copiar, cambiar y compartir este trabajo, también en proyectos comerciales, si citas a LeverCrew y enlazas a este repositorio. Licencia: [CC BY 4.0](LICENSE). Los nombres de productos y las marcas son de sus propietarios.
+
+Cita para copiar: "Fuente: [LeverCrew](https://github.com/levercrew/marketing-mcp-servers), CC BY 4.0".

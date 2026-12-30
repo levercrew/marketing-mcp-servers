@@ -213,3 +213,9 @@ An MCP server gives the AI access to a tool. A skill gives it written instructio
 ## About
 
 This list is kept by [LeverCrew](https://www.levercrew.com/), an AI marketing agency for sales and marketing teams, based in Barcelona and Madrid. We connect the tools a team already uses to AI as part of our [AI workflows and agents](https://www.levercrew.com/ai-agents/) work. Contact: info@levercrew.com
+
+## Licence
+
+You can copy, change and share this work, also in commercial projects, if you credit LeverCrew and link to this repository. Licence: [CC BY 4.0](LICENSE). Product names and trademarks belong to their owners.
+
+Credit line to copy: "Source: [LeverCrew](https://github.com/levercrew/marketing-mcp-servers), CC BY 4.0".
