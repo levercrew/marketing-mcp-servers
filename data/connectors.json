@@ -1,0 +1,2198 @@
+{
+  "name": "Marketing MCP servers",
+  "description": "53 MCP servers for marketing and sales tools: server address, access, plan and first paid price.",
+  "homepage": "https://www.levercrew.com/mcp-connectors/",
+  "checked": "2026-12-30",
+  "tools": [
+    {
+      "id": "ahrefs",
+      "name": "Ahrefs",
+      "jobs": [
+        "seo"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://api.ahrefs.com/mcp/mcp",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/ahrefs",
+      "access": "read_write",
+      "works_on_free_plan": false,
+      "first_paid_price": {
+        "amount": 119,
+        "currency": "EUR",
+        "per": "month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://docs.ahrefs.com/en/mcp/docs/introduction",
+      "pricing_url": "https://ahrefs.com/pricing",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Looks up keywords, backlinks, rankings and AI mentions, and creates or changes projects and keyword lists.",
+        "reads": "keywords, backlinks, rankings, AI mentions",
+        "writes": "projects and competitors, keyword lists, Brand Radar reports, social media posts",
+        "plan_needed": "Lite, Standard, Advanced or Enterprise",
+        "free_plan": null,
+        "price": "€119 a month",
+        "price_note": "Lite, with 200,000 API units",
+        "before_you_connect": "The Starter plan (€27) and the free plan do not include the connector. The assistant can also delete projects."
+      },
+      "es": {
+        "what_it_does": "Consulta palabras clave, enlaces, posiciones y menciones en IA, y crea o cambia proyectos y listas de palabras clave.",
+        "reads": "palabras clave, enlaces, posiciones, menciones en IA",
+        "writes": "proyectos y competidores, listas de palabras clave, informes de Brand Radar, publicaciones en redes",
+        "plan_needed": "Lite, Standard, Advanced o Enterprise",
+        "free_plan": null,
+        "price": "119 € al mes",
+        "price_note": "Lite, con 200.000 unidades de API",
+        "before_you_connect": "El plan Starter (27 €) y el gratuito no incluyen el conector. La IA también puede borrar proyectos."
+      }
+    },
+    {
+      "id": "apify",
+      "name": "Apify",
+      "jobs": [
+        "research",
+        "automation"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://mcp.apify.com",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/apify-773fbb",
+      "access": "read_write",
+      "works_on_free_plan": true,
+      "first_paid_price": {
+        "amount": 19,
+        "currency": "USD",
+        "per": "month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://docs.apify.com/platform/integrations/mcp",
+      "pricing_url": "https://apify.com/pricing",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Finds and runs ready-made tools, called Actors, that collect data from social media, maps, shops and websites.",
+        "reads": "social media data, Google Maps, web pages, earlier results",
+        "writes": "data collection runs",
+        "plan_needed": "Every plan, including Free",
+        "free_plan": "$5 of use a month, without a card.",
+        "price": "$19 a month",
+        "price_note": "Starter, with $19 of use included",
+        "before_you_connect": "Each Actor has its own price. For social media and maps, add the server by its address."
+      },
+      "es": {
+        "what_it_does": "Busca y ejecuta herramientas ya hechas, llamadas Actors, que recogen datos de redes sociales, mapas, tiendas y webs.",
+        "reads": "datos de redes sociales, Google Maps, páginas web, resultados anteriores",
+        "writes": "recogidas de datos",
+        "plan_needed": "Todos los planes, incluido el gratuito",
+        "free_plan": "5 $ de uso al mes, sin tarjeta.",
+        "price": "19 $ al mes",
+        "price_note": "Starter, con 19 $ de uso incluido",
+        "before_you_connect": "Cada Actor tiene su precio. Para redes sociales y mapas, añade el servidor por su dirección."
+      }
+    },
+    {
+      "id": "apollo",
+      "name": "Apollo",
+      "jobs": [
+        "contacts",
+        "outreach"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://mcp.apollo.io/mcp",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/apollo-connector",
+      "access": "read_write",
+      "works_on_free_plan": true,
+      "first_paid_price": {
+        "amount": 49,
+        "currency": "USD",
+        "per": "user_month",
+        "billed_yearly": true
+      },
+      "docs_url": "https://docs.apollo.io/docs/apollo-mcp",
+      "pricing_url": "https://www.apollo.io/pricing",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Finds people and companies, adds their emails and phone numbers, and puts them in email sequences.",
+        "reads": "people, companies, job posts, sequence results",
+        "writes": "contacts, deals, email sequences, single emails",
+        "plan_needed": "Every plan, including Free",
+        "free_plan": "75 credits per user a month. The search needs a work email address.",
+        "price": "$49 per user a month, billed yearly",
+        "price_note": "Basic, with 2,500 credits per user",
+        "before_you_connect": "Credits that you do not use end with the month. A search across extra data vendors can use credits even when it finds nothing."
+      },
+      "es": {
+        "what_it_does": "Busca personas y empresas, añade sus emails y teléfonos y las mete en secuencias de email.",
+        "reads": "personas, empresas, ofertas de empleo, resultados de secuencias",
+        "writes": "contactos, oportunidades, secuencias de email, emails sueltos",
+        "plan_needed": "Todos los planes, incluido el gratuito",
+        "free_plan": "75 créditos por usuario al mes. La búsqueda pide un email de empresa.",
+        "price": "49 $ por usuario al mes, con pago anual",
+        "price_note": "Basic, con 2.500 créditos por usuario",
+        "before_you_connect": "Los créditos que no usas se pierden al acabar el mes. Una búsqueda en proveedores de datos extra puede gastar créditos aunque no encuentre nada."
+      }
+    },
+    {
+      "id": "attio",
+      "name": "Attio",
+      "jobs": [
+        "crm"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://mcp.attio.com/mcp",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/attio",
+      "access": "read_write",
+      "works_on_free_plan": true,
+      "first_paid_price": {
+        "amount": 45,
+        "currency": "EUR",
+        "per": "month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://docs.attio.com/mcp/overview",
+      "pricing_url": "https://attio.com/pricing",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Looks up contacts and deals, searches emails and calls, logs notes, creates tasks and updates deals.",
+        "reads": "people and deals, emails, call recordings (Pro plan), sales reports",
+        "writes": "people and deals, notes and tasks, list entries, custom fields",
+        "plan_needed": "Every plan, including Free",
+        "free_plan": "Up to 3 users and 50,000 records.",
+        "price": "€45 a month",
+        "price_note": "Plus, with one user. Each extra user costs €39.",
+        "before_you_connect": "The connector asks the assistant to confirm each change with you. Reading needs no confirmation."
+      },
+      "es": {
+        "what_it_does": "Consulta y actualiza contactos y oportunidades, busca en emails y llamadas y crea notas y tareas.",
+        "reads": "personas y oportunidades, emails, grabaciones de llamadas (plan Pro), informes de ventas",
+        "writes": "personas y oportunidades, notas y tareas, listas, campos personalizados",
+        "plan_needed": "Todos los planes, incluido el gratuito",
+        "free_plan": "Hasta 3 usuarios y 50.000 registros.",
+        "price": "45 € al mes",
+        "price_note": "Plus, con un usuario. Cada usuario extra cuesta 39 €.",
+        "before_you_connect": "El conector pide a la IA que confirme contigo cada cambio. Para leer no hace falta confirmación."
+      }
+    },
+    {
+      "id": "brevo",
+      "name": "Brevo",
+      "jobs": [
+        "store"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://mcp.brevo.com/v1/brevo/mcp",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/brevo",
+      "access": "read_write",
+      "works_on_free_plan": true,
+      "first_paid_price": {
+        "amount": 9,
+        "currency": "USD",
+        "per": "month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://developers.brevo.com/docs/mcp-protocol",
+      "pricing_url": "https://www.brevo.com/pricing/",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Reads campaign results, contacts and segments, and saves email and SMS drafts that you send.",
+        "reads": "campaign results, contacts and lists, segments, SMS campaigns",
+        "writes": "email drafts, email templates, SMS drafts",
+        "plan_needed": "Every plan, including Free",
+        "free_plan": "Up to 300 emails a day.",
+        "price": "$9 a month",
+        "price_note": "Starter, from 5,000 emails",
+        "before_you_connect": "The connector in Claude’s directory cannot send or schedule campaigns. A direct connection with a key can read and change everything."
+      },
+      "es": {
+        "what_it_does": "Lee resultados de campañas, contactos y segmentos, y guarda borradores de email y SMS que tú envías.",
+        "reads": "resultados de campañas, contactos y listas, segmentos, campañas de SMS",
+        "writes": "borradores de email, plantillas de email, borradores de SMS",
+        "plan_needed": "Todos los planes, incluido el gratuito",
+        "free_plan": "Hasta 300 emails al día.",
+        "price": "9 $ al mes",
+        "price_note": "Starter, desde 5.000 emails",
+        "before_you_connect": "El conector del directorio de Claude no puede enviar ni programar campañas. Una conexión directa con clave puede leer y cambiar todo."
+      }
+    },
+    {
+      "id": "canva",
+      "name": "Canva",
+      "jobs": [
+        "content"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://mcp.canva.com/mcp",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/canva-connector",
+      "access": "read_write",
+      "works_on_free_plan": true,
+      "first_paid_price": {
+        "amount": 12,
+        "currency": "EUR",
+        "per": "month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://www.canva.dev/docs/apps/mcp/",
+      "pricing_url": "https://www.canva.com/pricing/",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Finds your designs, makes new ones from a description, edits them and exports them as PDF, PNG or video.",
+        "reads": "designs, folders, comments, brand kits",
+        "writes": "new designs, changes to designs, comments, exported files",
+        "plan_needed": "Every plan, including Free",
+        "free_plan": "Search, create, edit and export designs.",
+        "price": "€12 a month",
+        "price_note": "Pro, for one person",
+        "before_you_connect": "Resizing, brand kits and automatic text filling need Pro or above."
+      },
+      "es": {
+        "what_it_does": "Busca tus diseños, crea otros a partir de una descripción, los edita y los exporta en PDF, PNG o vídeo.",
+        "reads": "diseños, carpetas, comentarios, kits de marca",
+        "writes": "diseños nuevos, cambios en diseños, comentarios, archivos exportados",
+        "plan_needed": "Todos los planes, incluido el gratuito",
+        "free_plan": "Buscar, crear, editar y exportar diseños.",
+        "price": "12 € al mes",
+        "price_note": "Pro, para una persona",
+        "before_you_connect": "Necesitas Pro o superior para cambiar tamaños, usar kits de marca y rellenar textos automáticamente."
+      }
+    },
+    {
+      "id": "clay",
+      "name": "Clay",
+      "jobs": [
+        "contacts"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://api.clay.com/v3/mcp",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/clay",
+      "access": "read_write",
+      "works_on_free_plan": true,
+      "first_paid_price": {
+        "amount": 50,
+        "currency": "USD",
+        "per": "month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://university.clay.com/docs/using-clay-in-claude",
+      "pricing_url": "https://www.clay.com/pricing",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Finds people and companies, adds contact and company data, and runs the workflows your team built in Clay.",
+        "reads": "people, companies, emails and phones, credits left",
+        "writes": "Clay workflows, CRM records, sequence contacts",
+        "plan_needed": "Every plan, including Free. CRM changes start on the Growth plan.",
+        "free_plan": "100 data credits and 500 actions a month, without phone numbers.",
+        "price": "$50 a month",
+        "price_note": "Flex, with 500 data credits and 3,000 actions",
+        "before_you_connect": "Clay’s pages disagree on whether an empty search uses credits. On paid plans, set a credit limit for each person first."
+      },
+      "es": {
+        "what_it_does": "Busca personas y empresas, añade datos de contacto y de empresa y ejecuta los flujos que tu equipo creó en Clay.",
+        "reads": "personas, empresas, emails y teléfonos, créditos restantes",
+        "writes": "flujos de Clay, registros del CRM, contactos en secuencias",
+        "plan_needed": "Todos los planes, incluido el gratuito. Los cambios en el CRM empiezan en el plan Growth.",
+        "free_plan": "100 créditos de datos y 500 acciones al mes, sin teléfonos.",
+        "price": "50 $ al mes",
+        "price_note": "Flex, con 500 créditos de datos y 3.000 acciones",
+        "before_you_connect": "Las páginas de Clay no coinciden en si una búsqueda vacía gasta créditos. En los planes de pago, pon antes un límite de créditos por persona."
+      }
+    },
+    {
+      "id": "close",
+      "name": "Close",
+      "jobs": [
+        "crm",
+        "outreach"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://mcp.close.com/mcp",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/close",
+      "access": "read_write",
+      "works_on_free_plan": false,
+      "first_paid_price": {
+        "amount": 19,
+        "currency": "USD",
+        "per": "month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://help.close.com/docs/mcp-server",
+      "pricing_url": "https://www.close.com/pricing",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Searches and updates leads and deals, reads sales activity, and writes email and SMS templates.",
+        "reads": "leads and contacts, deals, sales activity, templates",
+        "writes": "leads and contacts, deals, email and SMS templates, workflows",
+        "plan_needed": "Every plan",
+        "free_plan": null,
+        "price": "$19 a month",
+        "price_note": "Solo, for one user. Teams start at $49 per user.",
+        "before_you_connect": "You choose the access when you connect: read only, safe changes, or full access with deletions."
+      },
+      "es": {
+        "what_it_does": "Busca y actualiza clientes potenciales y oportunidades, consulta la actividad de ventas y escribe plantillas de email y SMS.",
+        "reads": "clientes potenciales y contactos, oportunidades, actividad de ventas, plantillas",
+        "writes": "clientes potenciales y contactos, oportunidades, plantillas de email y SMS, flujos",
+        "plan_needed": "Todos los planes",
+        "free_plan": null,
+        "price": "19 $ al mes",
+        "price_note": "Solo, para un usuario. Los equipos empiezan en 49 $ por usuario.",
+        "before_you_connect": "Eliges el acceso al conectar: solo lectura, cambios seguros o acceso completo con borrados."
+      }
+    },
+    {
+      "id": "crunchbase",
+      "name": "Crunchbase",
+      "jobs": [
+        "contacts"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://mcp.crunchbase.com/",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/crunchbase-mcp",
+      "access": "read_write",
+      "works_on_free_plan": true,
+      "first_paid_price": {
+        "amount": 99,
+        "currency": "USD",
+        "per": "user_month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://data.crunchbase.com/docs/mcp-overview",
+      "pricing_url": "https://www.crunchbase.com/buy/select-product",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Looks up companies, funding rounds and investors, and saves the results to a list.",
+        "reads": "company profiles, funding rounds, investors, people",
+        "writes": "company lists",
+        "plan_needed": "Free, Pro or Business",
+        "free_plan": "A monthly data allowance. Crunchbase does not publish its size.",
+        "price": "$99 per user a month",
+        "price_note": "Pro, with a monthly data allowance",
+        "before_you_connect": "Requests stop when the monthly data allowance ends. Crunchbase does not publish its size for Free and Pro."
+      },
+      "es": {
+        "what_it_does": "Consulta empresas, rondas de inversión e inversores y guarda los resultados en una lista.",
+        "reads": "perfiles de empresa, rondas de inversión, inversores, personas",
+        "writes": "listas de empresas",
+        "plan_needed": "Free, Pro o Business",
+        "free_plan": "Una cantidad de datos al mes. Crunchbase no publica cuánta.",
+        "price": "99 $ por usuario al mes",
+        "price_note": "Pro, con una cantidad mensual de datos",
+        "before_you_connect": "Las consultas se paran cuando se acaban los datos del mes. Crunchbase no publica la cantidad de Free y Pro."
+      }
+    },
+    {
+      "id": "crustdata",
+      "name": "Crustdata",
+      "jobs": [
+        "contacts"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://mcp.crustdata.com/mcp",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/crustdata",
+      "access": "read_write",
+      "works_on_free_plan": true,
+      "first_paid_price": null,
+      "docs_url": "https://docs.crustdata.com/for-agents/mcp",
+      "pricing_url": "https://crustdata.com/pricing",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Searches people and companies, adds profile data, and sends an alert when a company or person changes.",
+        "reads": "people, companies, work emails and phones, job posts",
+        "writes": "change alerts, messages to Slack",
+        "plan_needed": "Every plan, including Free",
+        "free_plan": "Free credits. The number is not published.",
+        "price": "Pay per use",
+        "price_note": "Credits when you need them. The price is not published.",
+        "before_you_connect": "The docs list the email and phone search under Enterprise plans."
+      },
+      "es": {
+        "what_it_does": "Busca personas y empresas, añade datos de perfil y avisa cuando cambia una empresa o una persona.",
+        "reads": "personas, empresas, emails y teléfonos de trabajo, ofertas de empleo",
+        "writes": "alertas de cambios, mensajes a Slack",
+        "plan_needed": "Todos los planes, incluido el gratuito",
+        "free_plan": "Créditos gratis. La cantidad no está publicada.",
+        "price": "Pago por uso",
+        "price_note": "Créditos cuando los necesitas. El precio no está publicado.",
+        "before_you_connect": "La documentación coloca la búsqueda de emails y teléfonos en los planes Enterprise."
+      }
+    },
+    {
+      "id": "dataforseo",
+      "name": "DataForSEO",
+      "jobs": [
+        "seo"
+      ],
+      "connection": "address",
+      "beta": false,
+      "server_url": "https://mcp.dataforseo.com/v3/mcp",
+      "claude_directory_url": null,
+      "access": "read_only",
+      "works_on_free_plan": false,
+      "first_paid_price": {
+        "amount": 50,
+        "currency": "USD",
+        "per": "one_payment",
+        "billed_yearly": false
+      },
+      "docs_url": "https://dataforseo.com/model-context-protocol",
+      "pricing_url": "https://dataforseo.com/pricing",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Looks up search results, keyword volumes, backlinks, site audits and brand mentions in AI answers.",
+        "reads": "Google results, keyword volumes, backlinks, AI mentions",
+        "writes": "Nothing: it only looks things up",
+        "plan_needed": "Any account with a balance. There are no plans.",
+        "free_plan": "$1 of trial credit, once.",
+        "price": "$50 in one payment",
+        "price_note": "Smallest payment. The balance does not expire.",
+        "before_you_connect": "Each request takes money from the balance. A page of Google results starts at $0.0006."
+      },
+      "es": {
+        "what_it_does": "Consulta resultados de búsqueda, volúmenes de palabras clave, enlaces, auditorías web y menciones en respuestas de IA.",
+        "reads": "resultados de Google, volúmenes de búsqueda, enlaces, menciones en IA",
+        "writes": "Nada: solo consulta",
+        "plan_needed": "Cualquier cuenta con saldo. No hay planes.",
+        "free_plan": "1 $ de crédito de prueba, una sola vez.",
+        "price": "50 $ en un pago",
+        "price_note": "Pago mínimo. El saldo no caduca.",
+        "before_you_connect": "Cada consulta se descuenta del saldo. Una página de resultados de Google cuesta desde 0,0006 $."
+      }
+    },
+    {
+      "id": "designerbox",
+      "name": "DesignerBox",
+      "jobs": [
+        "content"
+      ],
+      "connection": "address",
+      "beta": false,
+      "server_url": "https://mcp.designerbox.ai/api",
+      "claude_directory_url": null,
+      "access": "read_write",
+      "works_on_free_plan": true,
+      "first_paid_price": {
+        "amount": 15,
+        "currency": "EUR",
+        "per": "month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://designerbox.ai/mcp/docs",
+      "pricing_url": "https://designerbox.ai/pricing",
+      "run_by_a_levercrew_founder": true,
+      "en": {
+        "what_it_does": "Makes product photos, ads and short videos from a written request, with your brand kit.",
+        "reads": "brand kit, saved workflows and apps, your pictures and videos, plan and credits",
+        "writes": "pictures and ads, videos, avatars, brand profile, workflow runs",
+        "plan_needed": "Every plan can make pictures from the chat, including Free. Your own product photos and your own prompts start on Pro. Videos start on the next plan up, at €75 a month. From 1 January 2027, only businesses with a valid VAT number can buy a paid plan in the EU.",
+        "free_plan": "Pictures for personal use, with a watermark.",
+        "price": "€15 a month",
+        "price_note": "First paid plan, for personal use. Pro costs €35 and adds your own photos, your own prompts and the licence for ads and shops.",
+        "before_you_connect": "Each picture or video uses credits from your plan. Your chat asks you before it uses them, and you can turn this question off in the chat app. The assistant can also delete pictures, videos and workflows."
+      },
+      "es": {
+        "what_it_does": "Crea fotos de producto, anuncios y vídeos cortos a partir de una petición escrita, con tu kit de marca.",
+        "reads": "kit de marca, flujos de trabajo y apps guardados, tus imágenes y vídeos, plan y créditos",
+        "writes": "imágenes y anuncios, vídeos, avatares, perfil de marca, ejecución de flujos de trabajo",
+        "plan_needed": "Todos los planes pueden crear imágenes desde el chat, incluido el gratuito. Para usar tus propias fotos de producto y escribir tus propios prompts necesitas Pro. Para crear vídeos necesitas el plan siguiente, de 75 € al mes. Desde el 1 de enero de 2027, en la UE solo las empresas con un número de IVA válido (NIF-IVA) pueden contratar un plan de pago.",
+        "free_plan": "Imágenes para uso personal, con marca de agua.",
+        "price": "15 € al mes",
+        "price_note": "Primer plan de pago, para uso personal. Pro cuesta 35 € y añade tus propias fotos, tus propios prompts y la licencia para anuncios y tiendas.",
+        "before_you_connect": "Cada imagen o vídeo gasta créditos de tu plan. El chat te pide permiso antes de gastarlos, y puedes desactivar esa pregunta en la app del chat. La IA también puede borrar imágenes, vídeos y flujos de trabajo."
+      }
+    },
+    {
+      "id": "elevenlabs",
+      "name": "ElevenLabs",
+      "jobs": [
+        "content"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://api.elevenlabs.io/v1/mcp",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/elevenlabs",
+      "access": "read_write",
+      "works_on_free_plan": false,
+      "first_paid_price": {
+        "amount": 6,
+        "currency": "USD",
+        "per": "month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://elevenlabs.io/docs/eleven-api/resources/mcp-server",
+      "pricing_url": "https://elevenlabs.io/pricing",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Makes voice recordings, images, video and music from a description, and builds voice agents.",
+        "reads": "voice agents, call transcripts, voices, audio you transcribe",
+        "writes": "voice recordings, images and video, music and sounds, voice agents",
+        "plan_needed": "The pages we read name no plan",
+        "free_plan": "10,000 credits a month, without a commercial licence.",
+        "price": "$6 a month",
+        "price_note": "Starter, with 30,000 credits",
+        "before_you_connect": "The connector in Claude’s directory makes no images, video or music. For those, add the server address below."
+      },
+      "es": {
+        "what_it_does": "Crea locuciones, imágenes, vídeo y música a partir de una descripción, y crea agentes de voz.",
+        "reads": "agentes de voz, transcripciones de llamadas, voces, audio que transcribes",
+        "writes": "locuciones, imágenes y vídeo, música y sonidos, agentes de voz",
+        "plan_needed": "Las páginas que leímos no nombran ningún plan",
+        "free_plan": "10.000 créditos al mes, sin licencia comercial.",
+        "price": "6 $ al mes",
+        "price_note": "Starter, con 30.000 créditos",
+        "before_you_connect": "El conector del directorio de Claude no crea imágenes, vídeo ni música. Para eso, añade la dirección del servidor."
+      }
+    },
+    {
+      "id": "exa",
+      "name": "Exa",
+      "jobs": [
+        "research"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://mcp.exa.ai/mcp",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/exa-connector",
+      "access": "read_only",
+      "works_on_free_plan": true,
+      "first_paid_price": {
+        "amount": 4,
+        "currency": "USD",
+        "per": "1000_lite_searches",
+        "billed_yearly": false
+      },
+      "docs_url": "https://exa.ai/docs/get-started/exa-mcp",
+      "pricing_url": "https://exa.ai/pricing",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Searches the web, reads pages, and runs longer research that can build lists of companies or people.",
+        "reads": "search results, web pages, companies and people, research reports",
+        "writes": "Nothing: it only looks things up",
+        "plan_needed": "Every plan. Basic search also works without an account.",
+        "free_plan": "$10 of credit a month.",
+        "price": "$4",
+        "price_note": "for 1,000 Lite searches. Auto searches cost $7.",
+        "before_you_connect": "Emails ($0.02) and phone numbers ($0.07) that the research finds cost extra."
+      },
+      "es": {
+        "what_it_does": "Busca en la web, lee páginas y hace investigaciones largas que pueden crear listas de empresas o personas.",
+        "reads": "resultados de búsqueda, páginas web, empresas y personas, informes",
+        "writes": "Nada: solo consulta",
+        "plan_needed": "Todos los planes. La búsqueda básica funciona también sin cuenta.",
+        "free_plan": "10 $ de crédito al mes.",
+        "price": "4 $",
+        "price_note": "por 1.000 búsquedas Lite. Las búsquedas Auto cuestan 7 $.",
+        "before_you_connect": "Los emails (0,02 $) y teléfonos (0,07 $) que encuentra la investigación se pagan aparte."
+      }
+    },
+    {
+      "id": "firecrawl",
+      "name": "Firecrawl",
+      "jobs": [
+        "research"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://mcp.firecrawl.dev/v2/mcp-oauth",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/firecrawl-connector",
+      "access": "read_only",
+      "works_on_free_plan": true,
+      "first_paid_price": {
+        "amount": 19,
+        "currency": "USD",
+        "per": "month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://docs.firecrawl.dev/mcp-server",
+      "pricing_url": "https://www.firecrawl.dev/pricing",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Searches the web and reads pages and PDFs, so the assistant can research companies and competitors.",
+        "reads": "search results, web pages, PDFs, data lists",
+        "writes": "Nothing: it only looks things up",
+        "plan_needed": "Every plan, including Free",
+        "free_plan": "1,000 credits a month, without a card.",
+        "price": "$19 a month",
+        "price_note": "Hobby, with 15,000 credits",
+        "before_you_connect": "One page read costs 1 credit. A missing page (error 404) costs 1 credit too."
+      },
+      "es": {
+        "what_it_does": "Busca en la web y lee páginas y PDF, para que la IA investigue empresas y competidores.",
+        "reads": "resultados de búsqueda, páginas web, PDF, listas de datos",
+        "writes": "Nada: solo consulta",
+        "plan_needed": "Todos los planes, incluido el gratuito",
+        "free_plan": "1.000 créditos al mes, sin tarjeta.",
+        "price": "19 $ al mes",
+        "price_note": "Hobby, con 15.000 créditos",
+        "before_you_connect": "Leer una página cuesta 1 crédito. Una página que no existe (error 404) también cuesta 1 crédito."
+      }
+    },
+    {
+      "id": "fullenrich",
+      "name": "FullEnrich",
+      "jobs": [
+        "contacts"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://mcp.fullenrich.com/mcp",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/fullenrich-mcp",
+      "access": "read_only",
+      "works_on_free_plan": false,
+      "first_paid_price": {
+        "amount": 29,
+        "currency": "EUR",
+        "per": "month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://help.fullenrich.com/en/articles/14190120-mcp-server",
+      "pricing_url": "https://fullenrich.com/pricing",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Finds people and companies, looks up work emails and mobile numbers, and exports the list as a file.",
+        "reads": "people, companies, work emails, mobile numbers",
+        "writes": "Nothing: it only looks things up",
+        "plan_needed": "Pro, Enterprise or the free trial",
+        "free_plan": null,
+        "price": "€29 a month",
+        "price_note": "Pro, with 500 credits",
+        "before_you_connect": "The connector does not ask before it spends credits. Tell the assistant to show the cost first."
+      },
+      "es": {
+        "what_it_does": "Busca personas y empresas, encuentra emails de trabajo y móviles y exporta la lista en un archivo.",
+        "reads": "personas, empresas, emails de trabajo, móviles",
+        "writes": "Nada: solo consulta",
+        "plan_needed": "Pro, Enterprise o la prueba gratuita",
+        "free_plan": null,
+        "price": "29 € al mes",
+        "price_note": "Pro, con 500 créditos",
+        "before_you_connect": "El conector no pregunta antes de gastar créditos. Pide a la IA que te enseñe primero el coste."
+      }
+    },
+    {
+      "id": "google-ads",
+      "name": "Google Ads",
+      "jobs": [
+        "ads"
+      ],
+      "connection": "install",
+      "beta": false,
+      "server_url": null,
+      "claude_directory_url": null,
+      "access": "read_write",
+      "works_on_free_plan": false,
+      "first_paid_price": null,
+      "docs_url": "https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server",
+      "pricing_url": "https://developers.google.com/google-ads/api/docs/developer-toolkit/mcp-server",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Reports on campaigns and adds assets, labels and negative keywords. It cannot create campaigns or change budgets.",
+        "reads": "campaign reports, search terms, keywords, accounts",
+        "writes": "text and image assets, labels, negative keywords",
+        "plan_needed": "Any account, plus a Google Cloud project",
+        "free_plan": null,
+        "price": "You pay for the ads only",
+        "price_note": "No subscription. The server is open source.",
+        "before_you_connect": "Google does not host this server. A technical person installs it, and Google must approve API access first."
+      },
+      "es": {
+        "what_it_does": "Muestra resultados de campañas y añade recursos, etiquetas y palabras clave negativas. No crea campañas ni cambia presupuestos.",
+        "reads": "informes de campañas, términos de búsqueda, palabras clave, cuentas",
+        "writes": "recursos de texto e imagen, etiquetas, palabras clave negativas",
+        "plan_needed": "Cualquier cuenta y un proyecto de Google Cloud",
+        "free_plan": null,
+        "price": "Solo pagas los anuncios",
+        "price_note": "Sin suscripción. El servidor es de código abierto.",
+        "before_you_connect": "Google no aloja este servidor. Lo instala una persona técnica, y antes Google debe aprobar el acceso a la API."
+      }
+    },
+    {
+      "id": "google-analytics",
+      "name": "Google Analytics",
+      "jobs": [
+        "ads"
+      ],
+      "connection": "install",
+      "beta": false,
+      "server_url": null,
+      "claude_directory_url": null,
+      "access": "read_write",
+      "works_on_free_plan": true,
+      "first_paid_price": null,
+      "docs_url": "https://developers.google.com/analytics/devguides/MCP",
+      "pricing_url": "https://marketingplatform.google.com/about/analytics/compare/",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Answers questions about website visitors, traffic sources and conversions.",
+        "reads": "traffic reports, live visitors, funnels, account settings",
+        "writes": "notes on reports, custom dimensions, key events",
+        "plan_needed": "Any Google Analytics account, plus a Google Cloud project",
+        "free_plan": "Standard Google Analytics.",
+        "price": "Free",
+        "price_note": "The standard version. The server is open source.",
+        "before_you_connect": "Google does not host this server, so a technical person installs it. It only reads until you turn on write mode."
+      },
+      "es": {
+        "what_it_does": "Responde preguntas sobre visitantes, fuentes de tráfico y conversiones de tu web.",
+        "reads": "informes de tráfico, visitas en tiempo real, embudos, ajustes de la cuenta",
+        "writes": "notas en informes, dimensiones personalizadas, eventos clave",
+        "plan_needed": "Cualquier cuenta de Google Analytics y un proyecto de Google Cloud",
+        "free_plan": "Google Analytics estándar.",
+        "price": "Gratis",
+        "price_note": "La versión estándar. El servidor es de código abierto.",
+        "before_you_connect": "Google no aloja este servidor, así que lo instala una persona técnica. Solo lee hasta que activas el modo de escritura."
+      }
+    },
+    {
+      "id": "holded",
+      "name": "Holded",
+      "jobs": [
+        "crm"
+      ],
+      "connection": "address",
+      "beta": false,
+      "server_url": "https://mcp.holded.com/mcp",
+      "claude_directory_url": null,
+      "access": "read_write",
+      "works_on_free_plan": false,
+      "first_paid_price": {
+        "amount": 19,
+        "currency": "EUR",
+        "per": "month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://www.holded.com/es/desarrolladores/mcp",
+      "pricing_url": "https://www.holded.com/pricing",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Answers questions about invoices and payments, drafts quotes, adds contacts and moves CRM deals.",
+        "reads": "invoices and quotes, payments, contacts and deals, stock",
+        "writes": "quotes and invoices, contacts and deals, notes, payment records",
+        "plan_needed": "Every paid plan. The free Light plan has no access.",
+        "free_plan": null,
+        "price": "€19 a month",
+        "price_note": "Starter, for one freelancer",
+        "before_you_connect": "Plans for companies start at €34 a month before tax. You choose read only or read and write when you connect."
+      },
+      "es": {
+        "what_it_does": "Responde preguntas sobre facturas y cobros, prepara presupuestos, añade contactos y mueve oportunidades del CRM.",
+        "reads": "facturas y presupuestos, cobros y pagos, contactos y oportunidades, stock",
+        "writes": "presupuestos y facturas, contactos y oportunidades, notas, registros de pago",
+        "plan_needed": "Todos los planes de pago. El plan gratuito Light no tiene acceso.",
+        "free_plan": null,
+        "price": "19 € al mes",
+        "price_note": "Starter, para un autónomo",
+        "before_you_connect": "Los planes para empresas empiezan en 34 € al mes sin impuestos. Al conectar eliges solo lectura o lectura y escritura."
+      }
+    },
+    {
+      "id": "hubspot",
+      "name": "HubSpot",
+      "jobs": [
+        "crm",
+        "content"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://mcp.hubspot.com/anthropic",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/hubspot",
+      "access": "read_write",
+      "works_on_free_plan": true,
+      "first_paid_price": {
+        "amount": 20,
+        "currency": "USD",
+        "per": "user_month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://knowledge.hubspot.com/integrations/set-up-and-use-the-hubspot-connector-for-claude",
+      "pricing_url": "https://www.hubspot.com/products/crm/starter",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Finds and updates CRM records, logs notes and tasks, reports on campaigns and drafts marketing emails.",
+        "reads": "contacts and deals, tickets, email results, page traffic",
+        "writes": "contacts and deals, notes and tasks, email drafts, landing pages",
+        "plan_needed": "Every plan, including the free tools",
+        "free_plan": "The free CRM, with no end date.",
+        "price": "$20 per user a month",
+        "price_note": "Starter, for one user",
+        "before_you_connect": "A HubSpot admin must approve the connector before other users can connect it."
+      },
+      "es": {
+        "what_it_does": "Busca y actualiza registros del CRM, crea notas y tareas, muestra resultados de campañas y prepara borradores de email.",
+        "reads": "contactos y oportunidades, tickets, resultados de emails, tráfico de páginas",
+        "writes": "contactos y oportunidades, notas y tareas, borradores de email, páginas de destino",
+        "plan_needed": "Todos los planes, incluidas las herramientas gratuitas",
+        "free_plan": "El CRM gratuito, sin fecha de fin.",
+        "price": "20 $ por usuario al mes",
+        "price_note": "Starter, para un usuario",
+        "before_you_connect": "Un administrador de HubSpot debe aprobar el conector antes de que lo conecten otros usuarios."
+      }
+    },
+    {
+      "id": "hunter",
+      "name": "Hunter",
+      "jobs": [
+        "contacts",
+        "outreach"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://mcp.hunter.io/mcp",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/hunter",
+      "access": "read_write",
+      "works_on_free_plan": true,
+      "first_paid_price": {
+        "amount": 49,
+        "currency": "EUR",
+        "per": "month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://hunter.io/mcp",
+      "pricing_url": "https://hunter.io/pricing",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Finds and checks work email addresses, saves leads and starts email sequences.",
+        "reads": "work emails, email checks, companies, sequence results",
+        "writes": "leads and lists, email sequences, CRM leads",
+        "plan_needed": "Every plan, including Free",
+        "free_plan": "50 credits a month and one email account.",
+        "price": "€49 a month",
+        "price_note": "Starter, with 2,000 credits",
+        "before_you_connect": "Hunter’s pages give no price for phone numbers. Monthly credits do not move to the next month."
+      },
+      "es": {
+        "what_it_does": "Encuentra y comprueba emails de trabajo, guarda clientes potenciales e inicia secuencias de email.",
+        "reads": "emails de trabajo, comprobación de emails, empresas, resultados de secuencias",
+        "writes": "clientes potenciales y listas, secuencias de email, clientes potenciales del CRM",
+        "plan_needed": "Todos los planes, incluido el gratuito",
+        "free_plan": "50 créditos al mes y una cuenta de email.",
+        "price": "49 € al mes",
+        "price_note": "Starter, con 2.000 créditos",
+        "before_you_connect": "Las páginas de Hunter no dan un precio para teléfonos. Los créditos del mes no pasan al siguiente."
+      }
+    },
+    {
+      "id": "instantly",
+      "name": "Instantly",
+      "jobs": [
+        "outreach",
+        "contacts"
+      ],
+      "connection": "address",
+      "beta": false,
+      "server_url": "https://mcp.instantly.ai",
+      "claude_directory_url": null,
+      "access": "read_write",
+      "works_on_free_plan": false,
+      "first_paid_price": {
+        "amount": 47,
+        "currency": "USD",
+        "per": "month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://developer.instantly.ai/mcp/introduction",
+      "pricing_url": "https://instantly.ai/pricing",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Creates email campaigns, adds leads, reads results and answers replies.",
+        "reads": "campaigns and results, leads, replies, sending accounts",
+        "writes": "campaigns, leads, replies",
+        "plan_needed": "A paid Outreach plan with API access",
+        "free_plan": null,
+        "price": "$47 a month",
+        "price_note": "Growth, with 5,000 emails a month",
+        "before_you_connect": "Instantly’s pages disagree on Growth. The help centre says Growth includes the API. The price table does not say. Ask before you pay."
+      },
+      "es": {
+        "what_it_does": "Crea campañas de email, añade clientes potenciales, lee resultados y contesta a quien responde.",
+        "reads": "campañas y resultados, clientes potenciales, respuestas, cuentas de envío",
+        "writes": "campañas, clientes potenciales, respuestas",
+        "plan_needed": "Un plan Outreach de pago con acceso a la API",
+        "free_plan": null,
+        "price": "47 $ al mes",
+        "price_note": "Growth, con 5.000 emails al mes",
+        "before_you_connect": "Las páginas de Instantly no coinciden sobre Growth. El centro de ayuda dice que Growth incluye la API. La tabla de precios no lo indica. Pregunta antes de pagar."
+      }
+    },
+    {
+      "id": "intercom",
+      "name": "Intercom",
+      "jobs": [
+        "store",
+        "support"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://mcp.intercom.com/mcp",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/intercom-connector",
+      "access": "read_write",
+      "works_on_free_plan": false,
+      "first_paid_price": {
+        "amount": 39,
+        "currency": "USD",
+        "per": "user_month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://developers.intercom.com/docs/guides/mcp",
+      "pricing_url": "https://www.intercom.com/pricing",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Searches customer conversations and contacts, writes help articles and adds internal notes.",
+        "reads": "conversations and tickets, contacts, companies, help articles",
+        "writes": "help articles, internal notes, conversation status",
+        "plan_needed": "Intercom’s docs name no plan",
+        "free_plan": null,
+        "price": "$39 per user a month",
+        "price_note": "Essential, for one user",
+        "before_you_connect": "The connector in Claude’s directory reaches US workspaces only. A workspace in the EU needs the EU address."
+      },
+      "es": {
+        "what_it_does": "Busca en conversaciones y contactos, escribe artículos de ayuda y añade notas internas.",
+        "reads": "conversaciones y tickets, contactos, empresas, artículos de ayuda",
+        "writes": "artículos de ayuda, notas internas, estado de conversaciones",
+        "plan_needed": "La documentación de Intercom no nombra ningún plan",
+        "free_plan": null,
+        "price": "39 $ por usuario al mes",
+        "price_note": "Essential, para un usuario",
+        "before_you_connect": "El conector del directorio de Claude solo llega a cuentas alojadas en EE. UU. Una cuenta en la UE necesita la dirección de la UE."
+      }
+    },
+    {
+      "id": "klaviyo",
+      "name": "Klaviyo",
+      "jobs": [
+        "store"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://mcp.klaviyo.com/mcp",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/klaviyo",
+      "access": "read_write",
+      "works_on_free_plan": false,
+      "first_paid_price": {
+        "amount": 20,
+        "currency": "USD",
+        "per": "month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://developers.klaviyo.com/en/docs/klaviyo_mcp_server",
+      "pricing_url": "https://www.klaviyo.com/pricing",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Reports on campaigns and flows, looks up profiles and segments, and creates campaigns and templates.",
+        "reads": "campaign reports, customer profiles, lists and segments, catalogue items",
+        "writes": "campaigns, email templates, flows, profiles",
+        "plan_needed": "Klaviyo’s docs name no plan limit",
+        "free_plan": "250 active profiles and 500 emails a month.",
+        "price": "$20 a month",
+        "price_note": "Email plan, for 500 active profiles",
+        "before_you_connect": "The server includes a tool that sends a campaign. Add read-only=true to the address if the assistant should only read."
+      },
+      "es": {
+        "what_it_does": "Muestra resultados de campañas y flujos, consulta perfiles y segmentos y crea campañas y plantillas.",
+        "reads": "informes de campañas, perfiles de clientes, listas y segmentos, artículos del catálogo",
+        "writes": "campañas, plantillas de email, flujos, perfiles",
+        "plan_needed": "La documentación de Klaviyo no pone límite por plan",
+        "free_plan": "250 perfiles activos y 500 emails al mes.",
+        "price": "20 $ al mes",
+        "price_note": "Plan Email, para 500 perfiles activos",
+        "before_you_connect": "El servidor incluye una herramienta que envía campañas. Añade read-only=true a la dirección si la IA solo debe leer."
+      }
+    },
+    {
+      "id": "lemlist",
+      "name": "lemlist",
+      "jobs": [
+        "outreach",
+        "contacts"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://app.lemlist.com/mcp",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/lemlist",
+      "access": "read_write",
+      "works_on_free_plan": false,
+      "first_paid_price": {
+        "amount": 69,
+        "currency": "USD",
+        "per": "month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://developer.lemlist.com/mcp/setup",
+      "pricing_url": "https://www.lemlist.com/pricing",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Builds outreach campaigns, finds leads and their emails, and starts or pauses a campaign.",
+        "reads": "campaign results, leads and status, people database",
+        "writes": "campaigns, leads, campaign status",
+        "plan_needed": "Email plan or above",
+        "free_plan": null,
+        "price": "$69 a month",
+        "price_note": "Email plan, with 50,000 emails a month",
+        "before_you_connect": "Emails and phone numbers use credits that you buy separately, from $20 a month."
+      },
+      "es": {
+        "what_it_does": "Crea campañas de prospección, encuentra clientes potenciales y sus emails e inicia o pausa una campaña.",
+        "reads": "resultados de campañas, clientes potenciales y su estado, base de datos de personas",
+        "writes": "campañas, clientes potenciales, estado de las campañas",
+        "plan_needed": "Plan Email o superior",
+        "free_plan": null,
+        "price": "69 $ al mes",
+        "price_note": "Plan Email, con 50.000 emails al mes",
+        "before_you_connect": "Los emails y teléfonos gastan créditos que se compran aparte, desde 20 $ al mes."
+      }
+    },
+    {
+      "id": "lusha",
+      "name": "Lusha",
+      "jobs": [
+        "contacts"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://mcp.lusha.com",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/lusha-connector",
+      "access": "read_write",
+      "works_on_free_plan": true,
+      "first_paid_price": {
+        "amount": 49.9,
+        "currency": "USD",
+        "per": "month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://docs.lusha.com/mcp/overview",
+      "pricing_url": "https://www.lusha.com/pricing/",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Finds contacts and companies, adds emails and phone numbers, and sends the list to your CRM.",
+        "reads": "contacts, companies, buying signals, similar companies",
+        "writes": "Lusha tables, CRM records, ideal customer profiles",
+        "plan_needed": "Every plan, with limits on Free and Starter",
+        "free_plan": "40 credits a month.",
+        "price": "$49.90 a month",
+        "price_note": "Starter, with 400 credits for one user",
+        "before_you_connect": "Starter credits do not move to the next month. Lusha’s pages disagree on whether an empty search uses a credit."
+      },
+      "es": {
+        "what_it_does": "Busca contactos y empresas, añade emails y teléfonos y envía la lista a tu CRM.",
+        "reads": "contactos, empresas, señales de compra, empresas parecidas",
+        "writes": "tablas de Lusha, registros del CRM, perfiles de cliente ideal",
+        "plan_needed": "Todos los planes, con límites en Free y Starter",
+        "free_plan": "40 créditos al mes.",
+        "price": "49,90 $ al mes",
+        "price_note": "Starter, con 400 créditos para un usuario",
+        "before_you_connect": "Los créditos de Starter no pasan al mes siguiente. Las páginas de Lusha no coinciden en si una búsqueda vacía gasta un crédito."
+      }
+    },
+    {
+      "id": "mailchimp",
+      "name": "Mailchimp",
+      "jobs": [
+        "store"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://mcp.mailchimp.com/mcp",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/intuit-mailchimp",
+      "access": "read_write",
+      "works_on_free_plan": true,
+      "first_paid_price": {
+        "amount": 12.18,
+        "currency": "EUR",
+        "per": "month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://mailchimp.com/developer/mcp/",
+      "pricing_url": "https://mailchimp.com/pricing/marketing/",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Reads campaign results and audiences, builds segments, and drafts campaigns that you confirm.",
+        "reads": "campaign reports, audiences, segments, products sold",
+        "writes": "campaign drafts, segments, test emails, scheduled campaigns",
+        "plan_needed": "Any plan, including Free",
+        "free_plan": "250 contacts and 500 emails a month.",
+        "price": "€12.18 a month",
+        "price_note": "Essentials, for 500 contacts",
+        "before_you_connect": "The connector in Claude’s directory only plans and drafts. Reports and scheduling need the server address below."
+      },
+      "es": {
+        "what_it_does": "Lee resultados de campañas y audiencias, crea segmentos y prepara campañas que tú confirmas.",
+        "reads": "informes de campañas, audiencias, segmentos, productos vendidos",
+        "writes": "borradores de campaña, segmentos, emails de prueba, campañas programadas",
+        "plan_needed": "Cualquier plan, incluido el gratuito",
+        "free_plan": "250 contactos y 500 emails al mes.",
+        "price": "12,18 € al mes",
+        "price_note": "Essentials, para 500 contactos",
+        "before_you_connect": "El conector del directorio de Claude solo planifica y crea borradores. Los informes y la programación necesitan la dirección del servidor."
+      }
+    },
+    {
+      "id": "make",
+      "name": "Make",
+      "jobs": [
+        "automation"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://mcp.make.com",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/make-connector",
+      "access": "read_write",
+      "works_on_free_plan": true,
+      "first_paid_price": {
+        "amount": 12,
+        "currency": "USD",
+        "per": "month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://developers.make.com/mcp-server",
+      "pricing_url": "https://www.make.com/en/pricing",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Runs your Make automations from the chat. On paid plans it can also build, change and delete them.",
+        "reads": "automations, run results, stored data",
+        "writes": "automations, stored data, webhooks, teams",
+        "plan_needed": "Every plan runs automations. Paid plans also build them.",
+        "free_plan": "1,000 credits a month. The assistant can only run automations.",
+        "price": "$12 a month",
+        "price_note": "Core, with 10,000 credits",
+        "before_you_connect": "An automation must be active and set to run on demand before the assistant can start it."
+      },
+      "es": {
+        "what_it_does": "Ejecuta tus automatizaciones de Make desde el chat. En los planes de pago también las crea, cambia y borra.",
+        "reads": "automatizaciones, resultados, datos guardados",
+        "writes": "automatizaciones, datos guardados, webhooks, equipos",
+        "plan_needed": "Todos los planes ejecutan automatizaciones. Los de pago también las crean.",
+        "free_plan": "1.000 créditos al mes. La IA solo puede ejecutar automatizaciones.",
+        "price": "12 $ al mes",
+        "price_note": "Core, con 10.000 créditos",
+        "before_you_connect": "La automatización debe estar activa y configurada para ejecutarse bajo demanda."
+      }
+    },
+    {
+      "id": "meta-ads",
+      "name": "Meta Ads",
+      "jobs": [
+        "ads"
+      ],
+      "connection": "address",
+      "beta": true,
+      "server_url": "https://mcp.facebook.com/ads",
+      "claude_directory_url": null,
+      "access": "read_write",
+      "works_on_free_plan": false,
+      "first_paid_price": null,
+      "docs_url": "https://developers.facebook.com/documentation/ads-commerce/ads-ai-connectors/ads-mcp-server/ads-mcp-server-overview",
+      "pricing_url": "https://www.facebook.com/business/ads/pricing",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Reports on Facebook and Instagram ads, and creates or edits campaigns, ads, audiences and A/B tests.",
+        "reads": "campaign reports, pixel quality, catalogue errors, activity log",
+        "writes": "campaigns and ads, audiences, product catalogues, A/B tests",
+        "plan_needed": "Any ad account, when Meta has given it access",
+        "free_plan": null,
+        "price": "You pay for the ads only",
+        "price_note": "No subscription. Meta charges nothing extra to connect.",
+        "before_you_connect": "Not every account has access yet. New campaigns start as drafts, and an admin can block budget changes."
+      },
+      "es": {
+        "what_it_does": "Muestra resultados de anuncios de Facebook e Instagram y crea o edita campañas, anuncios, audiencias y pruebas A/B.",
+        "reads": "informes de campañas, calidad del píxel, errores del catálogo, registro de actividad",
+        "writes": "campañas y anuncios, audiencias, catálogos de productos, pruebas A/B",
+        "plan_needed": "Cualquier cuenta publicitaria a la que Meta ya haya dado acceso",
+        "free_plan": null,
+        "price": "Solo pagas los anuncios",
+        "price_note": "Sin suscripción. Meta no cobra nada extra por conectar.",
+        "before_you_connect": "No todas las cuentas tienen acceso todavía. Las campañas nuevas empiezan como borrador, y un administrador puede bloquear cambios de presupuesto."
+      }
+    },
+    {
+      "id": "moreyou",
+      "name": "More.You",
+      "jobs": [
+        "content"
+      ],
+      "connection": "address",
+      "beta": false,
+      "server_url": "https://mcp.more.you/api",
+      "claude_directory_url": null,
+      "access": "read_write",
+      "works_on_free_plan": true,
+      "first_paid_price": {
+        "amount": 7,
+        "currency": "USD",
+        "per": "month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://more.you/mcp/docs",
+      "pricing_url": "https://more.you/pricing",
+      "run_by_a_levercrew_founder": true,
+      "en": {
+        "what_it_does": "Builds a link in bio page, one page with all your links for Instagram or TikTok, and reads its views and clicks.",
+        "reads": "pages and links, page design, views and clicks, number of email signups",
+        "writes": "pages, links, products and other blocks, page design, custom domain",
+        "plan_needed": "Every plan, including Free. The limits of your plan are the same as in the editor.",
+        "free_plan": "One page, with views and clicks for the last 7 and 30 days.",
+        "price": "$7 a month",
+        "price_note": "First paid plan. It adds your own domain and removes the More.You badge.",
+        "before_you_connect": "New pages start unpublished. On a published page, visitors see each change at once."
+      },
+      "es": {
+        "what_it_does": "Crea una página de link in bio, una sola página con todos tus enlaces para Instagram o TikTok, y lee sus visitas y clics.",
+        "reads": "páginas y enlaces, diseño de la página, visitas y clics, número de suscripciones por email",
+        "writes": "páginas, enlaces, productos y otros bloques, diseño de la página, dominio propio",
+        "plan_needed": "Todos los planes, incluido el gratuito. Los límites de tu plan son los mismos que en el editor.",
+        "free_plan": "Una página, con las visitas y clics de los últimos 7 y 30 días.",
+        "price": "7 $ al mes",
+        "price_note": "Primer plan de pago. Añade tu propio dominio y quita la insignia de More.You.",
+        "before_you_connect": "Las páginas nuevas empiezan sin publicar. En una página publicada, los visitantes ven cada cambio al momento."
+      }
+    },
+    {
+      "id": "n8n",
+      "name": "n8n",
+      "jobs": [
+        "automation"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": null,
+      "claude_directory_url": "https://claude.com/marketplace/plugins/n8n",
+      "access": "read_write",
+      "works_on_free_plan": true,
+      "first_paid_price": {
+        "amount": 24,
+        "currency": "EUR",
+        "per": "month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server",
+      "pricing_url": "https://n8n.io/pricing/",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Finds, runs, tests and builds n8n workflows, such as sending a new lead to the right person.",
+        "reads": "previews of all workflows, full workflows you turn on, run results, data tables",
+        "writes": "workflows, workflow runs, data tables",
+        "plan_needed": "Every hosted plan, or n8n on your own server",
+        "free_plan": "The Community Edition on your own server.",
+        "price": "€24 a month",
+        "price_note": "Starter, with 2,500 workflow runs",
+        "before_you_connect": "An owner or admin turns on MCP, then each workflow. Every n8n account has its own server address."
+      },
+      "es": {
+        "what_it_does": "Busca, ejecuta, prueba y crea flujos de n8n, como asignar un cliente potencial nuevo a la persona adecuada.",
+        "reads": "vistas previas de todos los flujos, flujos completos que activas, resultados, tablas de datos",
+        "writes": "flujos, ejecuciones, tablas de datos",
+        "plan_needed": "Todos los planes alojados, o n8n en tu propio servidor",
+        "free_plan": "La Community Edition en tu propio servidor.",
+        "price": "24 € al mes",
+        "price_note": "Starter, con 2.500 ejecuciones",
+        "before_you_connect": "Un propietario o administrador activa MCP y después cada flujo. Cada cuenta de n8n tiene su propia dirección."
+      }
+    },
+    {
+      "id": "peecai",
+      "name": "Peec AI",
+      "jobs": [
+        "seo"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://api.peec.ai/mcp",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/peec-ai",
+      "access": "read_write",
+      "works_on_free_plan": false,
+      "first_paid_price": {
+        "amount": 95,
+        "currency": "USD",
+        "per": "month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://docs.peec.ai/mcp/introduction",
+      "pricing_url": "https://peec.ai/pricing",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Reports how AI assistants mention your brand and competitors, and edits the prompts you track.",
+        "reads": "brand visibility in AI, competitors, pages that AI cites, recommended actions",
+        "writes": "tracked prompts, topics and tags, brands",
+        "plan_needed": "Every plan",
+        "free_plan": null,
+        "price": "$95 a month",
+        "price_note": "Starter, with 50 prompts and 3 AI models",
+        "before_you_connect": "Most changes need the Editor role in Peec AI."
+      },
+      "es": {
+        "what_it_does": "Muestra cómo mencionan los asistentes de IA a tu marca y a tus competidores, y edita los prompts que sigues.",
+        "reads": "visibilidad en IA, competidores, páginas que cita la IA, acciones recomendadas",
+        "writes": "prompts en seguimiento, temas y etiquetas, marcas",
+        "plan_needed": "Todos los planes",
+        "free_plan": null,
+        "price": "95 $ al mes",
+        "price_note": "Starter, con 50 prompts y 3 modelos de IA",
+        "before_you_connect": "La mayoría de los cambios pide el rol de Editor en Peec AI."
+      }
+    },
+    {
+      "id": "pipedrive",
+      "name": "Pipedrive",
+      "jobs": [
+        "crm"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://mcp.pipedrive.ai/mcp",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/pipedrive-mcp",
+      "access": "read_write",
+      "works_on_free_plan": false,
+      "first_paid_price": {
+        "amount": 14,
+        "currency": "USD",
+        "per": "user_month",
+        "billed_yearly": true
+      },
+      "docs_url": "https://support.pipedrive.com/en/article/mcp",
+      "pricing_url": "https://www.pipedrive.com/en/pricing",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Finds deals and contacts, updates records, plans follow-up activities, and drafts or sends emails.",
+        "reads": "deals and leads, contacts, activities and notes, emails",
+        "writes": "deals and leads, activities and notes, emails, products, projects (paid add-on)",
+        "plan_needed": "All four paid plans",
+        "free_plan": null,
+        "price": "$14 per user a month, billed yearly",
+        "price_note": "Lite, the first plan",
+        "before_you_connect": "Each plan has a daily limit for connected tools. When it ends, requests stop until the next day."
+      },
+      "es": {
+        "what_it_does": "Busca oportunidades y contactos, actualiza registros, planifica seguimientos y redacta o envía emails.",
+        "reads": "oportunidades y clientes potenciales, contactos, actividades y notas, emails",
+        "writes": "oportunidades y clientes potenciales, actividades y notas, emails, productos, proyectos (extra de pago)",
+        "plan_needed": "Los cuatro planes de pago",
+        "free_plan": null,
+        "price": "14 $ por usuario al mes, con pago anual",
+        "price_note": "Lite, el primer plan",
+        "before_you_connect": "Cada plan tiene un límite diario para herramientas conectadas. Al llegar a él, las consultas paran hasta el día siguiente."
+      }
+    },
+    {
+      "id": "postnext",
+      "name": "PostNext",
+      "jobs": [
+        "content"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://mcp.postnext.io/api",
+      "claude_directory_url": "https://claude.ai/directory/postnext",
+      "access": "read_write",
+      "works_on_free_plan": true,
+      "first_paid_price": {
+        "amount": 19,
+        "currency": "EUR",
+        "per": "month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://postnext.io/docs/mcp",
+      "pricing_url": "https://postnext.io/pricing",
+      "run_by_a_levercrew_founder": true,
+      "en": {
+        "what_it_does": "Writes and schedules posts for Instagram, TikTok, LinkedIn, X and Threads, and reads post results from Instagram and X.",
+        "reads": "social accounts, drafts, scheduled posts, Instagram and X results, brand profile",
+        "writes": "drafts, scheduled posts, uploads of your own images and videos",
+        "plan_needed": "Every plan, including Free. Suggestions for the best time to post need a paid plan. From 1 January 2027, only businesses with a valid VAT number can buy a paid plan in the EU.",
+        "free_plan": "1 social account and 10 posts a month. Drafts do not count.",
+        "price": "€19 a month",
+        "price_note": "First paid plan, for one person and 15 social accounts",
+        "before_you_connect": "LinkedIn posts go to your personal profile, not to a company page. By default, TikTok posts go to your TikTok inbox, and you publish them there."
+      },
+      "es": {
+        "what_it_does": "Escribe y programa publicaciones para Instagram, TikTok, LinkedIn, X y Threads, y lee los resultados de las publicaciones de Instagram y X.",
+        "reads": "cuentas de redes sociales, borradores, publicaciones programadas, resultados de Instagram y X, perfil de marca",
+        "writes": "borradores, publicaciones programadas, subida de tus propias imágenes y vídeos",
+        "plan_needed": "Todos los planes, incluido el gratuito. Las sugerencias sobre la mejor hora para publicar piden un plan de pago. Desde el 1 de enero de 2027, en la UE solo las empresas con un número de IVA válido (NIF-IVA) pueden contratar un plan de pago.",
+        "free_plan": "1 cuenta de redes sociales y 10 publicaciones al mes. Los borradores no cuentan.",
+        "price": "19 € al mes",
+        "price_note": "Primer plan de pago, para una persona y 15 cuentas de redes sociales",
+        "before_you_connect": "Las publicaciones de LinkedIn van a tu perfil personal, no a una página de empresa. Por defecto, las de TikTok llegan a tu bandeja de entrada de TikTok y las publicas tú allí."
+      }
+    },
+    {
+      "id": "prestashop",
+      "name": "PrestaShop",
+      "jobs": [
+        "store"
+      ],
+      "connection": "install",
+      "beta": false,
+      "server_url": null,
+      "claude_directory_url": null,
+      "access": "read_write",
+      "works_on_free_plan": false,
+      "first_paid_price": null,
+      "docs_url": "https://prestashop.com/docs/mcp-server/",
+      "pricing_url": "https://prestashop.com/prestashop-offers/classic/",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Finds products, orders and customers, and updates products, images and order status.",
+        "reads": "products and stock, orders and delivery, customers, newsletter subscribers",
+        "writes": "products, product images, orders, customers",
+        "plan_needed": "A store with PrestaShop’s MCP module",
+        "free_plan": null,
+        "price": "Free download",
+        "price_note": "PrestaShop Classic. You pay for hosting. We found no public price for the MCP module.",
+        "before_you_connect": "You install a module and get your own server address. A Viewer can only read, and an Editor can change data."
+      },
+      "es": {
+        "what_it_does": "Busca productos, pedidos y clientes, y actualiza productos, imágenes y el estado de los pedidos.",
+        "reads": "productos y stock, pedidos y envíos, clientes, suscriptores de la newsletter",
+        "writes": "productos, imágenes de producto, pedidos, clientes",
+        "plan_needed": "Una tienda con el módulo MCP de PrestaShop",
+        "free_plan": null,
+        "price": "Descarga gratis",
+        "price_note": "PrestaShop Classic. Pagas el alojamiento. No encontramos un precio público del módulo MCP.",
+        "before_you_connect": "Instalas un módulo y recibes tu propia dirección. Un Viewer solo lee y un Editor puede cambiar datos."
+      }
+    },
+    {
+      "id": "replyio",
+      "name": "Reply.io",
+      "jobs": [
+        "outreach"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://mcp.reply.io/",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/reply-io-mcp-for-claude",
+      "access": "read_write",
+      "works_on_free_plan": false,
+      "first_paid_price": {
+        "amount": 59,
+        "currency": "USD",
+        "per": "user_month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://docs.reply.io/mcp/overview",
+      "pricing_url": "https://reply.io/pricing/",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Builds outreach sequences, manages contacts, answers replies and approves AI drafts.",
+        "reads": "sequences and results, contacts, inbox, AI drafts",
+        "writes": "sequences, contacts, replies, tasks",
+        "plan_needed": "Every plan and the free trial",
+        "free_plan": null,
+        "price": "$59 per user a month",
+        "price_note": "Email Volume, with 1,000 active contacts",
+        "before_you_connect": "When you sign in with your account, the assistant gets every tool. An API key can have fewer rights."
+      },
+      "es": {
+        "what_it_does": "Crea secuencias de prospección, gestiona contactos, contesta a quien responde y aprueba borradores de IA.",
+        "reads": "secuencias y resultados, contactos, bandeja de entrada, borradores de IA",
+        "writes": "secuencias, contactos, respuestas, tareas",
+        "plan_needed": "Todos los planes y la prueba gratuita",
+        "free_plan": null,
+        "price": "59 $ por usuario al mes",
+        "price_note": "Email Volume, con 1.000 contactos activos",
+        "before_you_connect": "Si entras con tu cuenta, la IA recibe todas las herramientas. Una clave API puede tener menos permisos."
+      }
+    },
+    {
+      "id": "salesforce",
+      "name": "Salesforce",
+      "jobs": [
+        "crm"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://api.salesforce.com/platform/mcp/v1/platform/headless",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/salesforce-connector",
+      "access": "read_write",
+      "works_on_free_plan": false,
+      "first_paid_price": {
+        "amount": 195,
+        "currency": "EUR",
+        "per": "user_month",
+        "billed_yearly": true
+      },
+      "docs_url": "https://support.claude.com/en/articles/16952184-set-up-salesforce-in-claude-for-your-organization",
+      "pricing_url": "https://www.salesforce.com/eu/sales/pricing/",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Answers questions about deals and accounts, sums up support cases, and creates, updates or deletes records.",
+        "reads": "accounts, deals, support cases",
+        "writes": "accounts and deals, campaigns",
+        "plan_needed": "Enterprise Edition or above, with Flex Credits. Core has replaced Enterprise. In Claude: Team or Enterprise.",
+        "free_plan": null,
+        "price": "€195 per user a month, billed yearly",
+        "price_note": "Core, the plan that replaced Enterprise",
+        "before_you_connect": "The address works only with a key and a secret from your Salesforce admin. An owner of your Claude organization adds the connector."
+      },
+      "es": {
+        "what_it_does": "Responde preguntas sobre oportunidades y cuentas, resume casos de soporte y crea, actualiza o borra registros.",
+        "reads": "cuentas, oportunidades, casos de soporte",
+        "writes": "cuentas y oportunidades, campañas",
+        "plan_needed": "Enterprise Edition o superior, con Flex Credits. Core ha sustituido a Enterprise. En Claude: Team o Enterprise.",
+        "free_plan": null,
+        "price": "195 € por usuario al mes, con pago anual",
+        "price_note": "Core, el plan que sustituye a Enterprise",
+        "before_you_connect": "La dirección solo funciona con una clave y un secreto de tu administrador de Salesforce. Un propietario de tu organización en Claude añade el conector."
+      }
+    },
+    {
+      "id": "seranking",
+      "name": "SE Ranking",
+      "jobs": [
+        "seo"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://api.seranking.com/mcp",
+      "claude_directory_url": null,
+      "access": "read_write",
+      "works_on_free_plan": false,
+      "first_paid_price": {
+        "amount": 45,
+        "currency": "EUR",
+        "per": "one_payment",
+        "billed_yearly": false
+      },
+      "docs_url": "https://seranking.com/api/integrations/mcp/",
+      "pricing_url": "https://seranking.com/api-pricing.html",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Looks up keywords, backlinks, rankings and AI mentions, and creates projects, tracked keywords and audits.",
+        "reads": "keywords, backlinks, rankings and audits, AI mentions",
+        "writes": "projects, tracked keywords, site audits, sub-accounts",
+        "plan_needed": "Every subscription and every API plan",
+        "free_plan": null,
+        "price": "€45 in one payment",
+        "price_note": "Pay as you go, for 250,000 API credits. The Core plan costs €109 a month.",
+        "before_you_connect": "The assistant can delete projects, and you cannot undo that from Claude."
+      },
+      "es": {
+        "what_it_does": "Consulta palabras clave, enlaces, posiciones y menciones en IA, y crea proyectos, seguimientos y auditorías.",
+        "reads": "palabras clave, enlaces, posiciones y auditorías, menciones en IA",
+        "writes": "proyectos, palabras clave en seguimiento, auditorías web, subcuentas",
+        "plan_needed": "Todas las suscripciones y todos los planes de API",
+        "free_plan": null,
+        "price": "45 € en un pago",
+        "price_note": "Pago por uso, con 250.000 créditos de API. El plan Core cuesta 109 € al mes.",
+        "before_you_connect": "La IA puede borrar proyectos, y eso no se puede deshacer desde Claude."
+      }
+    },
+    {
+      "id": "semrush",
+      "name": "Semrush",
+      "jobs": [
+        "seo"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://mcp.semrush.com/v2/mcp",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/semrush",
+      "access": "read_only",
+      "works_on_free_plan": false,
+      "first_paid_price": {
+        "amount": 190,
+        "currency": "EUR",
+        "per": "month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://developer.semrush.com/api/v4/semrush-mcp/overview/",
+      "pricing_url": "https://www.semrush.com/pricing/",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Looks up keywords, competitors, backlinks, website traffic, tracked positions and site audits.",
+        "reads": "keywords, backlinks, traffic estimates, rankings and audits",
+        "writes": "Nothing: it only looks things up",
+        "plan_needed": "Starter or Pro+. Advanced needs extra API units.",
+        "free_plan": null,
+        "price": "€190 a month",
+        "price_note": "Starter, with 50,000 API units",
+        "before_you_connect": "Most reports use API units. The free plan does not include the connector."
+      },
+      "es": {
+        "what_it_does": "Consulta palabras clave, competidores, enlaces, tráfico web, posiciones y auditorías.",
+        "reads": "palabras clave, enlaces, estimaciones de tráfico, posiciones y auditorías",
+        "writes": "Nada: solo consulta",
+        "plan_needed": "Starter o Pro+. Advanced necesita unidades de API extra.",
+        "free_plan": null,
+        "price": "190 € al mes",
+        "price_note": "Starter, con 50.000 unidades de API",
+        "before_you_connect": "La mayoría de los informes gasta unidades de API. El plan gratuito no incluye el conector."
+      }
+    },
+    {
+      "id": "shopify",
+      "name": "Shopify",
+      "jobs": [
+        "store"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://mcp.shopify.com",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/shopify",
+      "access": "read_write",
+      "works_on_free_plan": false,
+      "first_paid_price": {
+        "amount": 32,
+        "currency": "EUR",
+        "per": "month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://help.shopify.com/en/manual/ai-powered-tools/connecting-ai-tools",
+      "pricing_url": "https://www.shopify.com/pricing",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Reads products, orders, customers and sales, and creates products, changes stock and makes discount codes.",
+        "reads": "products, orders and customers, stock, store reports",
+        "writes": "products, stock, discount codes, product images",
+        "plan_needed": "Shopify’s pages that we read name no plan limit",
+        "free_plan": null,
+        "price": "€32 a month",
+        "price_note": "Basic, for one online store",
+        "before_you_connect": "For a store you already have, use the connector in Claude’s directory. The public address only starts new stores."
+      },
+      "es": {
+        "what_it_does": "Lee productos, pedidos, clientes y ventas, y crea productos, cambia el stock y prepara códigos de descuento.",
+        "reads": "productos, pedidos y clientes, stock, informes de la tienda",
+        "writes": "productos, stock, códigos de descuento, imágenes de producto",
+        "plan_needed": "Las páginas de Shopify que leímos no ponen límite por plan",
+        "free_plan": null,
+        "price": "32 € al mes",
+        "price_note": "Basic, para una tienda online",
+        "before_you_connect": "Para una tienda que ya tienes, usa el conector del directorio de Claude. La dirección pública solo crea tiendas nuevas."
+      }
+    },
+    {
+      "id": "similarweb",
+      "name": "Similarweb",
+      "jobs": [
+        "seo",
+        "ads"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://mcp.similarweb.com",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/similarweb",
+      "access": "read_only",
+      "works_on_free_plan": false,
+      "first_paid_price": null,
+      "docs_url": "https://docs.similarweb.com/api-v5/mcp/getting-started-2/overview",
+      "pricing_url": "https://www.similarweb.com/packages/sales/",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Looks up traffic, traffic sources, audience and similar sites for any website or app.",
+        "reads": "website traffic, traffic sources, audiences, app data",
+        "writes": "Nothing: it only looks things up",
+        "plan_needed": "API-only, Business or Enterprise",
+        "free_plan": null,
+        "price": "Price on request",
+        "price_note": "Only the sales team gives the price",
+        "before_you_connect": "Plans with a public price start at $129 a month. The MCP guide does not say if they include the connector."
+      },
+      "es": {
+        "what_it_does": "Consulta tráfico, fuentes de tráfico, audiencia y sitios parecidos de cualquier web o app.",
+        "reads": "tráfico web, fuentes de tráfico, audiencias, datos de apps",
+        "writes": "Nada: solo consulta",
+        "plan_needed": "API-only, Business o Enterprise",
+        "free_plan": null,
+        "price": "Precio a consultar",
+        "price_note": "Solo el equipo de ventas da el precio",
+        "before_you_connect": "Los planes con precio público empiezan en 129 $ al mes. La guía de MCP no dice si incluyen el conector."
+      }
+    },
+    {
+      "id": "smartlead",
+      "name": "Smartlead",
+      "jobs": [
+        "outreach"
+      ],
+      "connection": "address",
+      "beta": false,
+      "server_url": "https://mcp.smartlead.ai/mcp",
+      "claude_directory_url": null,
+      "access": "read_write",
+      "works_on_free_plan": false,
+      "first_paid_price": {
+        "amount": 39,
+        "currency": "USD",
+        "per": "month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://api.smartlead.ai/mcp/overview",
+      "pricing_url": "https://www.smartlead.ai/pricing",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Builds email campaigns, adds leads, checks mailbox health and answers replies.",
+        "reads": "campaigns and results, replies, leads, mailbox health",
+        "writes": "campaigns, leads, replies, delivery tests",
+        "plan_needed": "Any paid plan, says the MCP guide",
+        "free_plan": null,
+        "price": "$39 a month",
+        "price_note": "Base, with 6,000 emails a month",
+        "before_you_connect": "Smartlead’s price file says that Base has no API, and Pro starts at $94 a month. Ask before you pay."
+      },
+      "es": {
+        "what_it_does": "Crea campañas de email, añade clientes potenciales, revisa la salud de los buzones y contesta a quien responde.",
+        "reads": "campañas y resultados, respuestas, clientes potenciales, salud de los buzones",
+        "writes": "campañas, clientes potenciales, respuestas, pruebas de entrega",
+        "plan_needed": "Cualquier plan de pago, según la guía de MCP",
+        "free_plan": null,
+        "price": "39 $ al mes",
+        "price_note": "Base, con 6.000 emails al mes",
+        "before_you_connect": "El archivo de precios de Smartlead dice que Base no tiene API, y Pro empieza en 94 $ al mes. Pregunta antes de pagar."
+      }
+    },
+    {
+      "id": "stripe",
+      "name": "Stripe",
+      "jobs": [
+        "store"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://mcp.stripe.com",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/stripe-connector",
+      "access": "read_write",
+      "works_on_free_plan": false,
+      "first_paid_price": null,
+      "docs_url": "https://docs.stripe.com/mcp",
+      "pricing_url": "https://stripe.com/en-es/pricing",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Reads customers, payments and subscription numbers, and creates payment links, coupons and invoices.",
+        "reads": "customers, invoices and payments, balances, sales reports",
+        "writes": "payment links, coupons, invoices, refunds",
+        "plan_needed": "Any Stripe account. The docs name no plan.",
+        "free_plan": null,
+        "price": "1.5% + €0.25",
+        "price_note": "for a payment with a standard European card. No monthly plan.",
+        "before_you_connect": "It can change live payment data, refunds included. Keep your approval on for every change."
+      },
+      "es": {
+        "what_it_does": "Lee clientes, pagos y datos de suscripciones, y crea enlaces de pago, cupones y facturas.",
+        "reads": "clientes, facturas y pagos, saldos, informes de ventas",
+        "writes": "enlaces de pago, cupones, facturas, reembolsos",
+        "plan_needed": "Cualquier cuenta de Stripe. La documentación no nombra ningún plan.",
+        "free_plan": null,
+        "price": "1,5 % + 0,25 €",
+        "price_note": "por pago con una tarjeta europea estándar. Sin cuota mensual.",
+        "before_you_connect": "Puede cambiar datos reales de pago, también reembolsos. Mantén tu aprobación activada para cada cambio."
+      }
+    },
+    {
+      "id": "supermetrics",
+      "name": "Supermetrics",
+      "jobs": [
+        "ads"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://mcp.supermetrics.com/mcp",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/supermetrics-connector",
+      "access": "read_write",
+      "works_on_free_plan": false,
+      "first_paid_price": {
+        "amount": 52,
+        "currency": "EUR",
+        "per": "month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://docs.supermetrics.com/docs/supermetrics-mcp-server",
+      "pricing_url": "https://supermetrics.com/pricing",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Brings numbers from your ad, analytics, CRM and shop accounts into one chat, and can edit ad campaigns.",
+        "reads": "Google, Meta and TikTok ads, Google Analytics, CRM and shop data, social media results",
+        "writes": "ad campaigns, social media posts, dashboards, audiences",
+        "plan_needed": "Any subscription",
+        "free_plan": null,
+        "price": "€52 a month",
+        "price_note": "Starter, with 2 data sources and 1 destination (where the data goes)",
+        "before_you_connect": "On Starter, Claude uses the only destination. Google Sheets costs extra. Campaign changes stay off until you turn them on."
+      },
+      "es": {
+        "what_it_does": "Junta en un chat los datos de anuncios, analítica, CRM y tienda, y puede editar campañas de anuncios.",
+        "reads": "anuncios de Google, Meta y TikTok, Google Analytics, datos de CRM y tienda, resultados en redes",
+        "writes": "campañas de anuncios, publicaciones en redes, paneles, audiencias",
+        "plan_needed": "Cualquier suscripción",
+        "free_plan": null,
+        "price": "52 € al mes",
+        "price_note": "Starter, con 2 fuentes de datos y 1 destino (adonde van los datos)",
+        "before_you_connect": "En Starter, Claude ocupa el único destino. Google Sheets se paga aparte. Los cambios en campañas están desactivados hasta que los activas."
+      }
+    },
+    {
+      "id": "tavily",
+      "name": "Tavily",
+      "jobs": [
+        "research"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://mcp.tavily.com/mcp/",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/tavily-connector",
+      "access": "read_only",
+      "works_on_free_plan": true,
+      "first_paid_price": {
+        "amount": 30,
+        "currency": "USD",
+        "per": "month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://docs.tavily.com/documentation/mcp",
+      "pricing_url": "https://www.tavily.com/pricing",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Searches the web, reads pages or whole sites, and returns researched answers with sources.",
+        "reads": "search results, web pages, whole sites, answers with sources",
+        "writes": "Nothing: it only looks things up",
+        "plan_needed": "Any plan. Requests use the plan’s credits.",
+        "free_plan": "1,000 credits a month, without a card.",
+        "price": "$30 a month",
+        "price_note": "Project, with 4,000 credits",
+        "before_you_connect": "One long research request can use up to 250 credits. A basic search uses 1."
+      },
+      "es": {
+        "what_it_does": "Busca en la web, lee páginas o sitios completos y devuelve respuestas investigadas con fuentes.",
+        "reads": "resultados de búsqueda, páginas web, sitios completos, respuestas con fuentes",
+        "writes": "Nada: solo consulta",
+        "plan_needed": "Cualquier plan. Las consultas gastan los créditos del plan.",
+        "free_plan": "1.000 créditos al mes, sin tarjeta.",
+        "price": "30 $ al mes",
+        "price_note": "Project, con 4.000 créditos",
+        "before_you_connect": "Una investigación larga puede gastar hasta 250 créditos. Una búsqueda básica gasta 1."
+      }
+    },
+    {
+      "id": "tiktok-ads",
+      "name": "TikTok Ads",
+      "jobs": [
+        "ads"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://business-api.tiktok.com/open_mcp/tt-ads-mcp-layer",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/tiktok-for-business",
+      "access": "read_write",
+      "works_on_free_plan": false,
+      "first_paid_price": null,
+      "docs_url": "https://business-api.tiktok.com/portal/docs/how-to-connect-to-tiktok-for-business-mcp-server/v1.3",
+      "pricing_url": "https://ads.tiktok.com/help/article/budget",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Reports on TikTok ads, and creates or edits campaigns, budgets, audiences and product catalogues.",
+        "reads": "campaign reports, audiences, catalogues, conversions",
+        "writes": "campaigns and ads, budgets, audiences, catalogues",
+        "plan_needed": "Any TikTok for Business account",
+        "free_plan": null,
+        "price": "You pay for the ads only",
+        "price_note": "No subscription. TikTok publishes no fee for the server.",
+        "before_you_connect": "The connection lasts 30 days. Then you approve it again with the same account."
+      },
+      "es": {
+        "what_it_does": "Muestra resultados de anuncios de TikTok y crea o edita campañas, presupuestos, audiencias y catálogos de productos.",
+        "reads": "informes de campañas, audiencias, catálogos, conversiones",
+        "writes": "campañas y anuncios, presupuestos, audiencias, catálogos",
+        "plan_needed": "Cualquier cuenta de TikTok for Business",
+        "free_plan": null,
+        "price": "Solo pagas los anuncios",
+        "price_note": "Sin suscripción. TikTok no publica ninguna tarifa por el servidor.",
+        "before_you_connect": "La conexión dura 30 días. Después la apruebas otra vez con la misma cuenta."
+      }
+    },
+    {
+      "id": "webflow",
+      "name": "Webflow",
+      "jobs": [
+        "content"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://mcp.webflow.com/mcp",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/webflow",
+      "access": "read_write",
+      "works_on_free_plan": true,
+      "first_paid_price": {
+        "amount": 25,
+        "currency": "USD",
+        "per": "month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://developers.webflow.com/mcp/reference/overview",
+      "pricing_url": "https://webflow.com/pricing",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Edits pages, updates website content in bulk, changes SEO titles and reads form submissions.",
+        "reads": "pages, content lists (CMS), form submissions, comments",
+        "writes": "pages, content lists (CMS), SEO titles, design styles",
+        "plan_needed": "Every site plan, including the free Starter",
+        "free_plan": "A webflow.io address, 2 pages and 50 form submissions.",
+        "price": "$25 a month",
+        "price_note": "Basic, for one site without a CMS",
+        "before_you_connect": "It cannot create a new site, so make the site in Webflow first. Traffic data is a paid extra."
+      },
+      "es": {
+        "what_it_does": "Edita páginas, actualiza contenido web en bloque, cambia títulos SEO y lee envíos de formularios.",
+        "reads": "páginas, listas de contenido (CMS), envíos de formularios, comentarios",
+        "writes": "páginas, listas de contenido (CMS), títulos SEO, estilos de diseño",
+        "plan_needed": "Todos los planes de sitio, incluido el Starter gratuito",
+        "free_plan": "Una dirección webflow.io, 2 páginas y 50 envíos de formularios.",
+        "price": "25 $ al mes",
+        "price_note": "Basic, para un sitio sin CMS",
+        "before_you_connect": "No puede crear un sitio nuevo, así que créalo antes en Webflow. Los datos de tráfico son un extra de pago."
+      }
+    },
+    {
+      "id": "windsorai",
+      "name": "Windsor.ai",
+      "jobs": [
+        "ads"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://mcp.windsor.ai/",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/windsor-ai-connector",
+      "access": "read_write",
+      "works_on_free_plan": true,
+      "first_paid_price": {
+        "amount": 23,
+        "currency": "USD",
+        "per": "month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://windsor.ai/documentation/mcp/",
+      "pricing_url": "https://windsor.ai/pricing/",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Brings numbers from your ad, analytics, social and shop accounts into one chat, and can change campaigns and posts.",
+        "reads": "Google, Meta and TikTok ads, Search Console, social media results, CRM and shop data",
+        "writes": "campaigns and budgets, Instagram and Facebook posts, Google Business Profile, Salesforce records",
+        "plan_needed": "Every plan, including Free",
+        "free_plan": "1 data source, 1 account and the last 30 days of data.",
+        "price": "$23 a month",
+        "price_note": "Basic, with 3 data sources",
+        "before_you_connect": "Changes are on from the start, and some can run without a question. In Claude, set each one to Always ask."
+      },
+      "es": {
+        "what_it_does": "Junta en un chat los datos de anuncios, analítica, redes y tienda, y puede cambiar campañas y publicaciones.",
+        "reads": "anuncios de Google, Meta y TikTok, Search Console, resultados en redes, datos de CRM y tienda",
+        "writes": "campañas y presupuestos, publicaciones de Instagram y Facebook, Perfil de Empresa en Google, registros de Salesforce",
+        "plan_needed": "Todos los planes, incluido el gratuito",
+        "free_plan": "1 fuente de datos, 1 cuenta y los últimos 30 días.",
+        "price": "23 $ al mes",
+        "price_note": "Basic, con 3 fuentes de datos",
+        "before_you_connect": "Los cambios están activados desde el principio, y algunos se hacen sin preguntar. En Claude, pon cada uno en Always ask."
+      }
+    },
+    {
+      "id": "woocommerce",
+      "name": "WooCommerce",
+      "jobs": [
+        "store"
+      ],
+      "connection": "directory",
+      "beta": true,
+      "server_url": "https://public-api.wordpress.com/wpcom/v2/mcp/v1",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/wordpress-com",
+      "access": "read_write",
+      "works_on_free_plan": true,
+      "first_paid_price": null,
+      "docs_url": "https://developer.woocommerce.com/docs/features/mcp/",
+      "pricing_url": "https://woocommerce.com/pricing/",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Finds products, orders and customers, creates products and coupons, and answers reviews.",
+        "reads": "products and reviews, orders and refunds, customers, coupons",
+        "writes": "products, orders and refunds, coupons, review replies",
+        "plan_needed": "A store connected to WordPress.com",
+        "free_plan": "The WooCommerce plugin.",
+        "price": "Free plugin",
+        "price_note": "You pay for hosting, payment fees and paid extensions.",
+        "before_you_connect": "WooCommerce calls this a developer preview. One tool can make a refund, so keep your approval on."
+      },
+      "es": {
+        "what_it_does": "Busca productos, pedidos y clientes, crea productos y cupones y contesta reseñas.",
+        "reads": "productos y reseñas, pedidos y reembolsos, clientes, cupones",
+        "writes": "productos, pedidos y reembolsos, cupones, respuestas a reseñas",
+        "plan_needed": "Una tienda conectada a WordPress.com",
+        "free_plan": "El plugin de WooCommerce.",
+        "price": "Plugin gratis",
+        "price_note": "Pagas el alojamiento, las comisiones de pago y las extensiones de pago.",
+        "before_you_connect": "WooCommerce lo llama versión preliminar para desarrolladores. Una herramienta puede hacer reembolsos, así que mantén tu aprobación activada."
+      }
+    },
+    {
+      "id": "wordpress",
+      "name": "WordPress.com",
+      "jobs": [
+        "content"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://public-api.wordpress.com/wpcom/v2/mcp/v1",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/wordpress-com",
+      "access": "read_write",
+      "works_on_free_plan": true,
+      "first_paid_price": {
+        "amount": 9,
+        "currency": "USD",
+        "per": "month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://wordpress.com/support/mcp/mcp-server/",
+      "pricing_url": "https://wordpress.com/pricing/",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Writes and updates posts and pages, answers comments, and reports which pages get traffic.",
+        "reads": "posts and pages, traffic, comments, site settings",
+        "writes": "posts and pages, comments, categories and tags, image captions",
+        "plan_needed": "Every WordPress.com site, including free sites",
+        "free_plan": "A site that shows WordPress.com ads.",
+        "price": "$9 a month",
+        "price_note": "Personal, before tax",
+        "before_you_connect": "A site on your own hosting needs the free Jetpack plugin. Deleted images and categories cannot come back."
+      },
+      "es": {
+        "what_it_does": "Escribe y actualiza entradas y páginas, contesta comentarios y muestra qué páginas reciben tráfico.",
+        "reads": "entradas y páginas, tráfico, comentarios, ajustes del sitio",
+        "writes": "entradas y páginas, comentarios, categorías y etiquetas, textos de imágenes",
+        "plan_needed": "Todos los sitios de WordPress.com, incluidos los gratuitos",
+        "free_plan": "Un sitio que muestra anuncios de WordPress.com.",
+        "price": "9 $ al mes",
+        "price_note": "Personal, sin impuestos",
+        "before_you_connect": "Un sitio en tu propio alojamiento necesita el plugin gratuito Jetpack. Las imágenes y categorías borradas no se recuperan."
+      }
+    },
+    {
+      "id": "zapier",
+      "name": "Zapier",
+      "jobs": [
+        "automation"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://mcp.zapier.com/api/v1/connect",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/zapier-connector",
+      "access": "read_write",
+      "works_on_free_plan": true,
+      "first_paid_price": {
+        "amount": 29.99,
+        "currency": "USD",
+        "per": "month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://docs.zapier.com/mcp/home",
+      "pricing_url": "https://zapier.com/pricing",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Takes actions in more than 10,000 connected apps, such as CRM updates and emails, and builds automations.",
+        "reads": "data in connected apps, CRM contacts, emails, run history",
+        "writes": "messages and emails, CRM records, spreadsheet rows, automations",
+        "plan_needed": "Every plan, including Free",
+        "free_plan": "100 tasks a month and automations of two steps.",
+        "price": "$29.99 a month",
+        "price_note": "Professional, with 750 tasks",
+        "before_you_connect": "Requests from AI assistants are free until 5 January 2027. After that, each successful request uses 1 task from your plan."
+      },
+      "es": {
+        "what_it_does": "Hace acciones en más de 10.000 apps conectadas, como cambios en el CRM y emails, y crea automatizaciones.",
+        "reads": "datos de apps conectadas, contactos del CRM, emails, historial",
+        "writes": "mensajes y emails, registros del CRM, filas de hojas de cálculo, automatizaciones",
+        "plan_needed": "Todos los planes, incluido el gratuito",
+        "free_plan": "100 tareas al mes y automatizaciones de dos pasos.",
+        "price": "29,99 $ al mes",
+        "price_note": "Professional, con 750 tareas",
+        "before_you_connect": "Las peticiones desde asistentes de IA son gratis hasta el 5 de enero de 2027. Después, cada petición completada gasta 1 tarea de tu plan."
+      }
+    },
+    {
+      "id": "zohocrm",
+      "name": "Zoho CRM",
+      "jobs": [
+        "crm"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://crm.zohomcp.com/mcp/message",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/zohocrm",
+      "access": "read_write",
+      "works_on_free_plan": true,
+      "first_paid_price": {
+        "amount": 20,
+        "currency": "USD",
+        "per": "user_month",
+        "billed_yearly": false
+      },
+      "docs_url": "https://www.zoho.com/crm/developer/docs/mcp/overview.html",
+      "pricing_url": "https://www.zoho.com/crm/zohocrm-pricing.html",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Searches leads and deals, adds notes and tags, and changes CRM fields. It can also delete records.",
+        "reads": "leads and deals, contacts, fields and layouts",
+        "writes": "leads and deals, notes and tags, custom fields",
+        "plan_needed": "Every plan, at no extra cost",
+        "free_plan": "Up to 3 users.",
+        "price": "$20 per user a month",
+        "price_note": "Standard, for one user",
+        "before_you_connect": "Each data region has its own server address, such as .com or .eu. Use the one of your Zoho account."
+      },
+      "es": {
+        "what_it_does": "Busca clientes potenciales y oportunidades, añade notas y etiquetas y cambia campos del CRM. También puede borrar registros.",
+        "reads": "clientes potenciales y oportunidades, contactos, campos y diseños de página",
+        "writes": "clientes potenciales y oportunidades, notas y etiquetas, campos personalizados",
+        "plan_needed": "Todos los planes, sin coste extra",
+        "free_plan": "Hasta 3 usuarios.",
+        "price": "20 $ por usuario al mes",
+        "price_note": "Standard, para un usuario",
+        "before_you_connect": "Cada región de datos tiene su propia dirección, como .com o .eu. Usa la de tu cuenta de Zoho."
+      }
+    },
+    {
+      "id": "zoominfo",
+      "name": "ZoomInfo",
+      "jobs": [
+        "contacts"
+      ],
+      "connection": "directory",
+      "beta": false,
+      "server_url": "https://mcp.zoominfo.com/mcp",
+      "claude_directory_url": "https://claude.com/marketplace/plugins/zoominfo-connector",
+      "access": "read_write",
+      "works_on_free_plan": true,
+      "first_paid_price": {
+        "amount": 20,
+        "currency": "USD",
+        "per": "one_payment",
+        "billed_yearly": false
+      },
+      "docs_url": "https://docs.zoominfo.com/docs/connect-to-zoominfo-mcp",
+      "pricing_url": "https://www.zoominfo.com/pricing",
+      "run_by_a_levercrew_founder": false,
+      "en": {
+        "what_it_does": "Researches companies, finds and completes contact records, and builds audience lists.",
+        "reads": "contacts, companies, buying signals, company news",
+        "writes": "audience lists, list rows, your sales context",
+        "plan_needed": "Pay as you go (access is free), Teams or Enterprise",
+        "free_plan": "A new account gets 1,000 ZoomInfo credits once.",
+        "price": "$20 in one payment",
+        "price_note": "Smallest credit purchase, for up to 10 users",
+        "before_you_connect": "Pay as you go does not include mobile numbers. The Teams plan starts at $3,000 a year."
+      },
+      "es": {
+        "what_it_does": "Investiga empresas, encuentra y completa registros de contacto y crea listas de audiencia.",
+        "reads": "contactos, empresas, señales de compra, noticias de empresas",
+        "writes": "listas de audiencia, filas de las listas, tu contexto de ventas",
+        "plan_needed": "Pago por uso (el acceso es gratis), Teams o Enterprise",
+        "free_plan": "Una cuenta nueva recibe 1.000 créditos de ZoomInfo una sola vez.",
+        "price": "20 $ en un pago",
+        "price_note": "La compra mínima de créditos, para hasta 10 usuarios",
+        "before_you_connect": "El pago por uso no incluye móviles. El plan Teams empieza en 3.000 $ al año."
+      }
+    }
+  ]
+}
